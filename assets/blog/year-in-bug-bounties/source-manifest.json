@@ -1,0 +1,851 @@
+{
+  "source": "https://shreyaschavhan.notion.site/Year-in-Bug-Bounties-from-0-to-25-700-in-12-months-Stats-Graphs-Learnings-Experiences-Plan-9ccb71a21f874d71be9e112a52620a80",
+  "pageId": "9ccb71a2-1f87-4d71-be9e-112a52620a80",
+  "lastEdited": "2025-07-08T12:04:03.731Z",
+  "chunks": 9,
+  "counts": {
+    "url": "https://shreyaschavhan.notion.site/Year-in-Bug-Bounties-from-0-to-25-700-in-12-months-Stats-Graphs-Learnings-Experiences-Plan-9ccb71a21f874d71be9e112a52620a80",
+    "pageId": "9ccb71a2-1f87-4d71-be9e-112a52620a80",
+    "lastEdited": "2025-07-08T12:04:03.731Z",
+    "blocks": 636,
+    "images": 74,
+    "tables": 11,
+    "tweets": 8
+  },
+  "assets": [
+    {
+      "id": "1d2cbbb6-68c7-494c-bba2-efaba69f6fc3",
+      "filename": "01-source-visual-1-1d2cbb.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/cde1e606-dbf3-4f40-ba3c-4e08734956b2/Untitled.png",
+      "caption": "",
+      "bytes": 145834,
+      "kind": "source",
+      "width": 1634,
+      "height": 580
+    },
+    {
+      "id": "15e05819-91f3-4cf5-a7aa-e3a4fb66d991",
+      "filename": "02-july-2023-dec-2023-15e058.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c572e048-0e19-498a-8545-ba26ed4e04b3/Untitled.png",
+      "caption": "July 2023 - Dec 2023",
+      "bytes": 110333,
+      "kind": "source",
+      "width": 1633,
+      "height": 573
+    },
+    {
+      "id": "381129eb-cc9d-4a61-98e9-ee343c647699",
+      "filename": "03-jan-2024-june-2024-381129.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/a1d513bd-8050-4f43-9d85-4f0173f49066/Untitled.png",
+      "caption": "Jan 2024 - June 2024",
+      "bytes": 103323,
+      "kind": "source",
+      "width": 1622,
+      "height": 577
+    },
+    {
+      "id": "e817f04d-2660-428e-9bff-5965ce3b185b",
+      "filename": "04-july-2023-sept-2023-e817f0.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/6fe92f1b-237e-4fed-85af-aaae3485d43c/Untitled.png",
+      "caption": "July 2023 - Sept 2023",
+      "bytes": 91123,
+      "kind": "source",
+      "width": 1632,
+      "height": 571
+    },
+    {
+      "id": "e0837658-18ad-463f-a1eb-aacd993ae03d",
+      "filename": "05-oct-2023-dec-2023-e08376.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/0e374419-4dce-437d-ae9b-c461da644240/Untitled.png",
+      "caption": "Oct 2023 - Dec 2023",
+      "bytes": 83573,
+      "kind": "source",
+      "width": 1633,
+      "height": 580
+    },
+    {
+      "id": "0c052b64-91e5-4d5d-b006-9ff556484975",
+      "filename": "06-jan-2024-march-2024-0c052b.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/815b3544-1ea3-45f0-af7b-a89eed066a54/Untitled.png",
+      "caption": "Jan 2024 - March 2024",
+      "bytes": 90837,
+      "kind": "source",
+      "width": 1638,
+      "height": 590
+    },
+    {
+      "id": "d91b699e-77d4-42bd-9482-6d6622ec1965",
+      "filename": "07-april-2024-june-2024-d91b69.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/41bd9871-9a51-4716-9074-f8c65fd4e363/Untitled.png",
+      "caption": "April 2024 - June 2024",
+      "bytes": 85889,
+      "kind": "source",
+      "width": 1642,
+      "height": 595
+    },
+    {
+      "id": "1ae618cf-d6c5-4c69-b32d-84da5bccec5a",
+      "filename": "08-july-2023-oct-2023-1ae618.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c05138c6-b154-4ada-8777-0b6ec8eb7e02/Untitled.png",
+      "caption": "July 2023 - Oct 2023",
+      "bytes": 111587,
+      "kind": "source",
+      "width": 1623,
+      "height": 568
+    },
+    {
+      "id": "25ad58bd-f623-4cfb-b7fb-ecfb9dc08aba",
+      "filename": "09-nov-2023-feb-2024-25ad58.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/b3552d7d-22e1-49eb-82f7-0519dc31b1bf/Untitled.png",
+      "caption": "Nov 2023 - Feb 2024",
+      "bytes": 104502,
+      "kind": "source",
+      "width": 1634,
+      "height": 585
+    },
+    {
+      "id": "f4382049-8e58-465f-90a9-387f7ad0a2ea",
+      "filename": "10-mar-2024-june-2024-f43820.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3b38a243-79e5-4802-b908-d8886e674a7c/Untitled.png",
+      "caption": "Mar 2024 - June 2024",
+      "bytes": 107184,
+      "kind": "source",
+      "width": 1634,
+      "height": 575
+    },
+    {
+      "id": "7e67bdb7-c84c-4056-be27-e029eaa4b11f",
+      "filename": "11-july-2023-7e67bd.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/034eb52f-3651-4264-a083-93cd8b44ee91/Untitled.png",
+      "caption": "July 2023",
+      "bytes": 71178,
+      "kind": "source",
+      "width": 1623,
+      "height": 573
+    },
+    {
+      "id": "6b829616-2409-4456-8274-6f2dc010fddd",
+      "filename": "12-july-2023-bug-bounty-6b8296.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/cb50ba2c-9dd3-493a-8a09-1eaaa9993451/35dd3b73-d6a0-44e9-a7bf-72741743c478.png",
+      "caption": "July 2023 - Bug Bounty",
+      "bytes": 205178,
+      "kind": "source",
+      "width": 1625,
+      "height": 930
+    },
+    {
+      "id": "92ac8bdc-a884-433e-a278-b64f29fc7c01",
+      "filename": "13-july-2023-cyber-study-92ac8b.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/13fbea8c-fd31-4553-a81e-75e9ae81c887/a907d348-9d57-4356-8b2b-dce20029f81c.png",
+      "caption": "July 2023 - Cyber Study",
+      "bytes": 158656,
+      "kind": "source",
+      "width": 1629,
+      "height": 507
+    },
+    {
+      "id": "f98bbba2-48ba-4a51-9867-2671e3ae9eb4",
+      "filename": "14-august-2023-f98bbb.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/22af1b41-8941-4672-bd02-c3eb3b40a1f3/Untitled.png",
+      "caption": "August 2023",
+      "bytes": 66989,
+      "kind": "source",
+      "width": 1639,
+      "height": 578
+    },
+    {
+      "id": "4095c8ae-d374-433c-bdfb-ec7ef9603c2a",
+      "filename": "15-august-2023-bug-bounty-4095c8.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/5c6bd868-af54-44b7-84d2-83ba2d0cca64/2de42c02-3834-4707-82cb-c5cf299698a7.png",
+      "caption": "August 2023 - Bug Bounty",
+      "bytes": 178923,
+      "kind": "source",
+      "width": 1548,
+      "height": 818
+    },
+    {
+      "id": "37782846-f801-4465-aa32-52eb5fcf2129",
+      "filename": "16-august-2023-cyberstudy-377828.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/e4e4a468-b801-4f5b-ae47-4937cbd8f869/105128a1-512a-4ab7-ad87-31af7cc1f7df.png",
+      "caption": "August 2023 - CyberStudy",
+      "bytes": 271709,
+      "kind": "source",
+      "width": 1599,
+      "height": 838
+    },
+    {
+      "id": "3f125d34-fd51-478f-ba13-cb9d1d9f0f2e",
+      "filename": "17-september-2023-bug-bounty-3f125d.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1436916f-3ef8-4775-8ad5-15c0abcded40/6d248ee9-3e05-418d-8571-6fca54d05646.png",
+      "caption": "September 2023 - Bug Bounty",
+      "bytes": 176918,
+      "kind": "source",
+      "width": 1613,
+      "height": 802
+    },
+    {
+      "id": "93e64522-b0f0-42c4-acca-aba81fef831c",
+      "filename": "18-september-2023-cyberstudy-93e645.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3fcbcb54-d2a7-4be6-b4d4-5e52655d7fe0/e2aa0b47-2bc0-4e47-89fb-0b136ee4bd36.png",
+      "caption": "September 2023 - Cyberstudy",
+      "bytes": 129085,
+      "kind": "source",
+      "width": 1584,
+      "height": 504
+    },
+    {
+      "id": "03c17b54-e61e-4c61-89a9-f077d5b04d98",
+      "filename": "19-september-2023-03c17b.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/5367aa0f-6b3e-4ec1-90b7-37830638befe/Untitled.png",
+      "caption": "September 2023",
+      "bytes": 69068,
+      "kind": "source",
+      "width": 1627,
+      "height": 568
+    },
+    {
+      "id": "95af5baf-bba0-4b2f-b418-284271543f9f",
+      "filename": "20-october-2023-bug-bounty-95af5b.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/71d38e99-27db-4b2f-96bf-e17af59000b3/3dbf5c7e-37c6-4bbb-8135-aab173d915f3.png",
+      "caption": "October 2023 - Bug Bounty",
+      "bytes": 206744,
+      "kind": "source",
+      "width": 1582,
+      "height": 940
+    },
+    {
+      "id": "cde7ee16-31c2-4bd8-bbf6-e418f0495622",
+      "filename": "21-october-2023-cyberstudy-cde7ee.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/d1777109-9883-433b-974c-df581261515e/db82a43d-433c-4e66-9e66-cd68aef8cb89.png",
+      "caption": "October 2023 - Cyberstudy",
+      "bytes": 126214,
+      "kind": "source",
+      "width": 1573,
+      "height": 493
+    },
+    {
+      "id": "2dce54a9-30dd-44a9-9a55-f2714781f209",
+      "filename": "22-october-2023-2dce54.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/55a40db4-6c9e-4e5f-a228-651c5bd18c9f/Untitled.png",
+      "caption": "October 2023",
+      "bytes": 61950,
+      "kind": "source",
+      "width": 1629,
+      "height": 565
+    },
+    {
+      "id": "618cb445-efa1-4df2-b4b1-4bfae75e83eb",
+      "filename": "23-november-2023-618cb4.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/5f3c3de4-9f72-42e4-bca7-dd948d9cec3d/Untitled.png",
+      "caption": "November 2023",
+      "bytes": 64434,
+      "kind": "source",
+      "width": 1626,
+      "height": 571
+    },
+    {
+      "id": "4062fd46-e02c-4989-b9d1-52798a3fa986",
+      "filename": "24-november-2023-bug-bounty-self-improvement-4062fd.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c1cdcc03-d743-43f1-a713-8a24ab6a5207/6154a459-7701-4c4d-8664-5f1fe7685653.png",
+      "caption": "November 2023 - Bug Bounty & Self Improvement",
+      "bytes": 185113,
+      "kind": "source",
+      "width": 1544,
+      "height": 939
+    },
+    {
+      "id": "b1ab8e14-42e4-4191-874c-e4d3d6a66dc6",
+      "filename": "25-november-2023-cyberstudy-b1ab8e.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/d7b6a39d-2363-4953-a9c6-0b04f6e98996/43328705-5ab8-43e9-bd34-35b85e9864d1.png",
+      "caption": "November 2023 - Cyberstudy",
+      "bytes": 308171,
+      "kind": "source",
+      "width": 1611,
+      "height": 935
+    },
+    {
+      "id": "4e48abac-9907-47bd-ad98-edec669a0dba",
+      "filename": "26-december-2023-4e48ab.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/0a4cba83-7e24-405c-b382-f5c06c12d242/Untitled.png",
+      "caption": "December 2023",
+      "bytes": 64749,
+      "kind": "source",
+      "width": 1619,
+      "height": 570
+    },
+    {
+      "id": "a28317c0-29ed-4150-8553-b172245932da",
+      "filename": "27-december-2023-bug-bounty-a28317.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/ddefe68e-7d01-4e53-b994-3287628e2314/6fcc0497-3ba6-4cf3-b939-f467e7b092b2.png",
+      "caption": "December 2023 - Bug Bounty",
+      "bytes": 156373,
+      "kind": "source",
+      "width": 1548,
+      "height": 688
+    },
+    {
+      "id": "f4904acb-114a-44ca-bce4-e821dde92bd1",
+      "filename": "28-source-visual-28-f4904a.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/7f45d0af-5d5e-40e2-92a2-99218271bf7d/Untitled.png",
+      "caption": "",
+      "bytes": 70370,
+      "kind": "source",
+      "width": 894,
+      "height": 785
+    },
+    {
+      "id": "2d89a7df-14e7-48fe-b698-9c2771534851",
+      "filename": "29-january-2024-2d89a7.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/d24a9c40-4308-44f2-ad31-92119f2614a6/Untitled.png",
+      "caption": "January 2024",
+      "bytes": 77287,
+      "kind": "source",
+      "width": 1634,
+      "height": 570
+    },
+    {
+      "id": "bb0663ad-1026-43eb-a527-4f7fe0cca48c",
+      "filename": "30-january-2024-bug-bounty-bb0663.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/8a1c542b-2bac-4584-8a0e-29acd2494ba5/9f452e90-a487-4d1b-b17a-88e3e87f48de.png",
+      "caption": "January 2024 - Bug Bounty",
+      "bytes": 178695,
+      "kind": "source",
+      "width": 1548,
+      "height": 820
+    },
+    {
+      "id": "3c1f2804-54c4-487d-ba0f-0bb2a70bc8f0",
+      "filename": "31-january-2024-cyberstudy-3c1f28.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/81371f6d-abd5-46da-8367-7d02ab3f744e/Untitled.png",
+      "caption": "January 2024 - Cyberstudy",
+      "bytes": 65335,
+      "kind": "source",
+      "width": 857,
+      "height": 852
+    },
+    {
+      "id": "d5076540-e123-423f-ad09-11cf0bfdd9ec",
+      "filename": "32-february-2024-d50765.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1edabe8f-ac2e-4f13-860e-f6251a3cbe0a/Untitled.png",
+      "caption": "February 2024",
+      "bytes": 68122,
+      "kind": "source",
+      "width": 1627,
+      "height": 567
+    },
+    {
+      "id": "026dacaa-ef94-41ec-b887-079f85bf757b",
+      "filename": "33-february-2024-bug-bounty-026dac.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/68427dd1-de39-443e-8a99-fcb029d523de/Untitled.png",
+      "caption": "February 2024 - Bug Bounty",
+      "bytes": 17253,
+      "kind": "source",
+      "width": 843,
+      "height": 287
+    },
+    {
+      "id": "094605e4-6960-4803-9bce-32ef91e52fca",
+      "filename": "34-february-2024-cyber-study-094605.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/4ba8dd6c-5f94-4d26-a670-e6b33d337171/Untitled.png",
+      "caption": "February 2024 - Cyber Study",
+      "bytes": 38647,
+      "kind": "source",
+      "width": 920,
+      "height": 451
+    },
+    {
+      "id": "2e9a54f7-e60f-4d77-bf6b-049a0f1c680a",
+      "filename": "35-march-2024-2e9a54.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/20a7a574-228f-4dd6-b0ee-0fb6653b03dd/Untitled.png",
+      "caption": "March 2024",
+      "bytes": 64712,
+      "kind": "source",
+      "width": 1626,
+      "height": 561
+    },
+    {
+      "id": "a1776661-0d12-474f-9f0c-40a0f0c9060d",
+      "filename": "36-march-2024-bug-bounty-a17766.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/797f6642-cdb8-429d-b100-2e7b98a6e61e/3eae0286-e40f-479a-a3dc-b24e3c788256.png",
+      "caption": "March 2024 - Bug Bounty",
+      "bytes": 133960,
+      "kind": "source",
+      "width": 1508,
+      "height": 588
+    },
+    {
+      "id": "6b8be4a1-eb37-4a44-8600-91e584209487",
+      "filename": "37-march-2024-cyber-study-6b8be4.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/ab57ff57-e380-435e-9ca3-d6f3e75986d2/Untitled.png",
+      "caption": "March 2024 - Cyber Study",
+      "bytes": 21190,
+      "kind": "source",
+      "width": 925,
+      "height": 285
+    },
+    {
+      "id": "6a832aaa-3650-4d80-8f83-30c762ca1594",
+      "filename": "38-april-2024-6a832a.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/15f6dbbf-4231-46dd-bd7b-15af3df1feac/Untitled.png",
+      "caption": "April 2024",
+      "bytes": 55816,
+      "kind": "source",
+      "width": 1624,
+      "height": 570
+    },
+    {
+      "id": "95c6e4c2-0c28-4138-930d-7e6edb83e813",
+      "filename": "39-april-2024-bug-bounty-95c6e4.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/08205d95-66ed-4361-a0f7-f2d61e09ad9c/300678a4-9905-4a3d-bf39-23b65cb5572f.png",
+      "caption": "April 2024 - Bug Bounty",
+      "bytes": 70561,
+      "kind": "source",
+      "width": 1519,
+      "height": 407
+    },
+    {
+      "id": "e107757b-a3cf-4080-88ef-c433e2bfbcbf",
+      "filename": "40-april-2024-cyberstudy-e10775.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/f8750f18-4ced-4070-a62e-87d20c679896/Untitled.png",
+      "caption": "April 2024 - Cyberstudy",
+      "bytes": 10711,
+      "kind": "source",
+      "width": 874,
+      "height": 164
+    },
+    {
+      "id": "a07b8a24-2468-47ec-9354-52f16c505d44",
+      "filename": "41-may-2024-a07b8a.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/eb7c50f5-5587-4655-9704-67becb862c27/Untitled.png",
+      "caption": "May 2024",
+      "bytes": 70468,
+      "kind": "source",
+      "width": 1629,
+      "height": 574
+    },
+    {
+      "id": "84d0c20e-4480-40a3-ada2-e8b5181e90a9",
+      "filename": "42-may-2024-bug-bounty-84d0c2.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/9e0c663e-512f-4892-902c-e7baf78046e7/Untitled.png",
+      "caption": "May 2024 - Bug Bounty",
+      "bytes": 22912,
+      "kind": "source",
+      "width": 880,
+      "height": 327
+    },
+    {
+      "id": "c8007636-6fd2-4534-ae3e-3138ab8c0018",
+      "filename": "43-may-2024-bug-bounty-c80076.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/9c29b46b-2c0d-4b07-b65d-72c32ac5e351/Untitled.png",
+      "caption": "May 2024 - Bug Bounty",
+      "bytes": 29671,
+      "kind": "source",
+      "width": 874,
+      "height": 403
+    },
+    {
+      "id": "bad66feb-7245-4dfc-8a59-1b69483326d2",
+      "filename": "44-june-2024-bad66f.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c679574e-86bb-41b9-a334-1e0cd6610f32/Untitled.png",
+      "caption": "June 2024",
+      "bytes": 60859,
+      "kind": "source",
+      "width": 1634,
+      "height": 587
+    },
+    {
+      "id": "102dd536-a595-4f5e-9bb3-4249a35c1034",
+      "filename": "45-june-2024-bug-bounty-102dd5.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/dd3698f5-6076-413e-ace5-b52aefefe6f2/Untitled.png",
+      "caption": "June 2024 - Bug Bounty",
+      "bytes": 18931,
+      "kind": "source",
+      "width": 853,
+      "height": 281
+    },
+    {
+      "id": "e1d33d91-a691-46b4-b111-970f140a1be8",
+      "filename": "46-june-2024-cyberstudy-e1d33d.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/569f095b-8679-499a-b583-54bdc8b81469/Untitled.png",
+      "caption": "June 2024 - Cyberstudy",
+      "bytes": 28967,
+      "kind": "source",
+      "width": 1124,
+      "height": 287
+    },
+    {
+      "id": "1bd8b666-37ab-4f41-b372-3e9895b02b7a",
+      "filename": "47-july-2023-19-31-days-1bd8b6.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/ac70192a-bfd1-4f0d-883c-af7b85009465/c6069956-fdea-4af4-a636-c84ca656b055.png",
+      "caption": "July 2023 - (19/31 days)",
+      "bytes": 2603032,
+      "kind": "source",
+      "width": 2000,
+      "height": 2518
+    },
+    {
+      "id": "6869a198-a27c-4952-a5a4-b5227b51929c",
+      "filename": "48-aug-2023-16-31-days-6869a1.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/0c3f0fb0-fb7d-4819-b5d4-bab20a02a410/99fbb692-4556-4cbc-8d6b-08ce0786b263.png",
+      "caption": "Aug 2023 - (16/31 days)",
+      "bytes": 2499916,
+      "kind": "source",
+      "width": 2000,
+      "height": 2518
+    },
+    {
+      "id": "850897cc-8f88-4c93-a7f2-b16c2580e753",
+      "filename": "49-sept-2023-23-30-days-850897.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/503a08ab-70a9-41cc-8411-3f4e86aa801c/c23a0168-3d86-491c-b634-13f6429e4c3f.png",
+      "caption": "Sept 2023 - (23/30 days)",
+      "bytes": 2727060,
+      "kind": "source",
+      "width": 2000,
+      "height": 2509
+    },
+    {
+      "id": "262f761a-581c-4084-b4fb-3d9460231f20",
+      "filename": "50-oct-2023-17-31-days-262f76.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/9167db9c-3101-482e-9330-98b498de8f05/2f97be8f-8aa7-4e79-8882-8dc83d07d168.png",
+      "caption": "Oct 2023 - (17/31 days)",
+      "bytes": 2562317,
+      "kind": "source",
+      "width": 2000,
+      "height": 2518
+    },
+    {
+      "id": "e70e6e2c-4c68-431f-8fc5-1d4b30aa8733",
+      "filename": "51-nov-2023-13-30-days-e70e6e.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1e932c8e-b6b2-4490-853d-d1c2129f4c84/15f76604-0b34-497e-9040-70ce8b319bdd.png",
+      "caption": "Nov 2023 - (13/30 days)",
+      "bytes": 2349799,
+      "kind": "source",
+      "width": 2000,
+      "height": 2509
+    },
+    {
+      "id": "ed51d4e4-b270-4fb8-aa57-a9aa2bd2a1a3",
+      "filename": "52-dec-2023-18-31-days-ed51d4.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/d30c1880-c469-4a17-afa9-b3850e04d4bd/f2552b8f-11ee-4152-9ccc-8ed0aa22d050.png",
+      "caption": "Dec 2023 - (18/31 days)",
+      "bytes": 2576859,
+      "kind": "source",
+      "width": 2000,
+      "height": 2518
+    },
+    {
+      "id": "005e7b38-a726-46ea-a734-32285d4200fc",
+      "filename": "53-jan-2024-21-31-days-005e7b.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/ab436ecf-5feb-44f4-93af-23723debc3ce/d1df03dd-8c59-4373-8f37-6b48e42ede4e.png",
+      "caption": "Jan 2024 - (21/31 days)",
+      "bytes": 2643056,
+      "kind": "source",
+      "width": 2000,
+      "height": 2518
+    },
+    {
+      "id": "c988cdb2-f58d-4e8d-9b18-c1d2f959062f",
+      "filename": "54-feb-2024-14-29-days-c988cd.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/5fadfac0-f4d1-4936-8124-fca54ca19be3/c0c11e7d-a1fd-474e-b509-8f7edb584076.png",
+      "caption": "Feb 2024 - (14/29 days)",
+      "bytes": 2405349,
+      "kind": "source",
+      "width": 2000,
+      "height": 2526
+    },
+    {
+      "id": "1b9b48c6-c2fc-4661-b581-86f6ae9ba2d5",
+      "filename": "55-march-2024-13-31-days-1b9b48.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1aaf9240-d777-40ee-b912-8efa1be361a8/724ff880-b312-4416-a433-f254e7c8a713.png",
+      "caption": "March 2024 - (13/31 days)",
+      "bytes": 2352084,
+      "kind": "source",
+      "width": 2000,
+      "height": 2526
+    },
+    {
+      "id": "bc93a7f9-0b6c-4be8-b71a-40fb626d5d83",
+      "filename": "56-april-2024-6-30-days-bc93a7.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1642b9f4-2e86-443e-97cc-82e6e14a493e/01e76245-e941-4844-8f30-ed8f5af70a9f.png",
+      "caption": "April 2024 - (6/30 days)",
+      "bytes": 1918591,
+      "kind": "source",
+      "width": 2000,
+      "height": 2509
+    },
+    {
+      "id": "3c50c6eb-bbf7-4163-9919-d244a5100b45",
+      "filename": "57-may-2024-15-31-days-3c50c6.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/5302ea7b-26ad-4ec2-9b5b-69ed0437edf8/3c08def6-5393-4283-b8d4-7a21da6da1bc.png",
+      "caption": "May 2024 - (15/31 days)",
+      "bytes": 2301824,
+      "kind": "source",
+      "width": 2000,
+      "height": 2509
+    },
+    {
+      "id": "c8242683-f475-4f22-a748-396859d4f466",
+      "filename": "58-june-2024-10-30-days-c82426.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c0f398e5-93f0-470e-8592-c6dcd5931319/016a43d7-27d6-4110-8dc6-b1376692ac43.png",
+      "caption": "June 2024 - (10/30 days)",
+      "bytes": 2086912,
+      "kind": "source",
+      "width": 2000,
+      "height": 2526
+    },
+    {
+      "id": "5a5bfdd3-4267-41fb-9b90-7cf3b846481c",
+      "filename": "59-source-visual-59-5a5bfd.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3408c9bb-e668-42f3-a99c-000aafb8937d/Untitled.png",
+      "caption": "",
+      "bytes": 42516,
+      "kind": "source",
+      "width": 769,
+      "height": 484
+    },
+    {
+      "id": "1dd33368-7a2a-4c2b-9087-482beed59e43",
+      "filename": "60-source-visual-60-1dd333.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/4eb419bb-fd74-4928-aa1f-fa15b49d8180/Untitled.png",
+      "caption": "",
+      "bytes": 36867,
+      "kind": "source",
+      "width": 767,
+      "height": 488
+    },
+    {
+      "id": "48cd8fad-e362-420b-b5e7-edc6cb644449",
+      "filename": "61-time-spent-per-week-for-last-52-weeks-i-e--48cd8f.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/fc7c0136-dec0-4518-8900-27da54822a59/Untitled.png",
+      "caption": "Time Spent Per Week (for last 52 weeks i.e 12 months)",
+      "bytes": 44381,
+      "kind": "source",
+      "width": 792,
+      "height": 481
+    },
+    {
+      "id": "abff5c87-4af5-4318-aac5-c256a51629ae",
+      "filename": "62-time-spent-total-for-last-52-weeks-i-e-12--abff5c.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/c8a48bd6-97e9-483e-a6be-0425228aec6f/Untitled.png",
+      "caption": "Time Spent Total (for last 52 weeks i.e 12 months)",
+      "bytes": 55668,
+      "kind": "source",
+      "width": 777,
+      "height": 494
+    },
+    {
+      "id": "8505cc77-d7af-4cae-9fd4-6ac43c6b12cd",
+      "filename": "63-source-visual-63-8505cc.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/195935b6-1c69-491f-9f86-2a411be6bfd8/Untitled.png",
+      "caption": "",
+      "bytes": 95175,
+      "kind": "source",
+      "width": 1624,
+      "height": 573
+    },
+    {
+      "id": "3e3563e7-7192-4d76-bf55-5de9072a6720",
+      "filename": "64-source-visual-64-3e3563.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/a50ec15d-8c94-4469-91db-022bcd28a080/Untitled.png",
+      "caption": "",
+      "bytes": 83055,
+      "kind": "source",
+      "width": 1633,
+      "height": 576
+    },
+    {
+      "id": "fe0523c4-437e-4b19-a59f-484592a58a22",
+      "filename": "65-source-visual-65-fe0523.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/1a96cb47-b22e-426e-82ce-8746d0c6482f/Untitled.png",
+      "caption": "",
+      "bytes": 71884,
+      "kind": "source",
+      "width": 1635,
+      "height": 574
+    },
+    {
+      "id": "ff63a58f-dc5d-4e64-818a-6a246a16c546",
+      "filename": "66-source-visual-66-ff63a5.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/97012f62-fb32-456b-b440-67b5be3716ea/Untitled.png",
+      "caption": "",
+      "bytes": 77981,
+      "kind": "source",
+      "width": 1634,
+      "height": 579
+    },
+    {
+      "id": "78096d9a-4c7d-434c-a1fc-f34879a38dcc",
+      "filename": "67-source-visual-67-78096d.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/e0b7e5b1-4890-487d-8bfe-e2507d8917cc/Untitled.png",
+      "caption": "",
+      "bytes": 88391,
+      "kind": "source",
+      "width": 1636,
+      "height": 587
+    },
+    {
+      "id": "1898748b-8b65-4408-b8f5-e3b225b1cceb",
+      "filename": "68-source-visual-68-189874.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/40910b61-2954-44d2-8cea-4deb007192b9/Untitled.png",
+      "caption": "",
+      "bytes": 72882,
+      "kind": "source",
+      "width": 1639,
+      "height": 578
+    },
+    {
+      "id": "8edb8869-a090-48cd-9d8a-38770d487a54",
+      "filename": "69-source-visual-69-8edb88.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/04822c34-337d-42ca-869c-406efad05a5b/Untitled.png",
+      "caption": "",
+      "bytes": 74290,
+      "kind": "source",
+      "width": 1633,
+      "height": 591
+    },
+    {
+      "id": "25abb21a-f8da-406c-88f5-93bc27a1a181",
+      "filename": "70-source-visual-70-25abb2.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3eb77d95-8ad4-4956-a142-bfcb181fbad2/Untitled.png",
+      "caption": "",
+      "bytes": 78497,
+      "kind": "source",
+      "width": 1646,
+      "height": 584
+    },
+    {
+      "id": "46a3222f-a93c-4ea0-be7d-43f9182eede3",
+      "filename": "71-source-visual-71-46a322.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3b18cdba-b50d-451e-9818-6db4c1c39ae2/Untitled.png",
+      "caption": "",
+      "bytes": 91816,
+      "kind": "source",
+      "width": 1643,
+      "height": 591
+    },
+    {
+      "id": "334518e9-64a5-47db-a223-6922d2d6553d",
+      "filename": "72-source-visual-72-334518.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/74e06f88-6312-49ad-ba8e-bf5a7684ec46/Untitled.png",
+      "caption": "",
+      "bytes": 83115,
+      "kind": "source",
+      "width": 1628,
+      "height": 601
+    },
+    {
+      "id": "cfb7e933-b045-48dd-95b8-96abfcfdca90",
+      "filename": "73-source-visual-73-cfb7e9.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/3005f695-65a2-416b-a078-ec16979de7b4/Untitled.png",
+      "caption": "",
+      "bytes": 104519,
+      "kind": "source",
+      "width": 1623,
+      "height": 573
+    },
+    {
+      "id": "6ed9789c-faf0-4a9f-a3a0-6e7c632acea5",
+      "filename": "74-source-visual-74-6ed978.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/ef2b7150-59e4-4dfc-9dfb-360b33f589b9/Untitled.png",
+      "caption": "",
+      "bytes": 381133,
+      "kind": "source",
+      "width": 850,
+      "height": 720
+    },
+    {
+      "id": "page-icon",
+      "filename": "article-icon.png",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/293c4a0c-4c24-45d4-a766-905fe0915e78/calendar.png",
+      "caption": "Original calendar icon",
+      "bytes": 21444,
+      "kind": "icon",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "id": "page-cover",
+      "filename": "original-cover.jpg",
+      "source": "https://prod-files-secure.s3.us-west-2.amazonaws.com/a740da8b-5411-49c8-b993-c03eb8fabe2b/28f945f2-ff13-47b6-80a9-829fa6edad1e/kyojuro-rengoku-5k-3840x2160-13969.jpg",
+      "caption": "Original credited article cover",
+      "bytes": 2263544,
+      "kind": "cover",
+      "height": 2160,
+      "width": 3840
+    }
+  ],
+  "tweets": [
+    {
+      "id": "1776934133815496994",
+      "url": "https://x.com/shreyas_chavhan/status/1776934133815496994",
+      "text": "I was getting a lot of DMs asking me how I got started, how I progressed so fast and if I can suggest a Roadmap for the beginners who also wanna get started and progress. Sharing the answer publicly.\n\nLink: https://t.co/AUYJ3HY2J5#BugBounty #bugbountytips",
+      "date": "April 7, 2024",
+      "media": "tweet-1776934133815496994.jpg",
+      "height": 900,
+      "width": 545
+    },
+    {
+      "id": "1763451572141408655",
+      "url": "https://x.com/shreyas_chavhan/status/1763451572141408655",
+      "text": "A few of you guys asked me to share the 10,000 h1 reports I collected and what I did to collect them, so I'm sharing this github repository for them. I hope it'll help:  https://t.co/nSdpTv87jP#bugbountytips #bugbounty",
+      "date": "March 1, 2024",
+      "media": "tweet-1763451572141408655.jpg",
+      "height": 340,
+      "width": 680
+    },
+    {
+      "id": "1772799609586557180",
+      "url": "https://x.com/shreyas_chavhan/status/1772799609586557180",
+      "text": "Yay, I was awarded a $11,000 bounty on @Hacker0x01 for my critical submission on @Quora !! Quora was where I got first introduced to bug bounty, and today my first submission on Quora got Triaged and paid as critical.\n\nLast 30 days: $14,250\n\n #TogetherWeHitHarder #BugBounty",
+      "date": "March 27, 2024",
+      "media": "tweet-1772799609586557180.jpg",
+      "height": 1200,
+      "width": 675
+    },
+    {
+      "id": "1793151229033640197",
+      "url": "https://x.com/shreyas_chavhan/status/1793151229033640197",
+      "text": "Almost 700 hours into bug bounties. Out of 40 programs I spent time on, I only got paid on 5. \nThere's a pattern I noticed and I think it's worth sharing.\n\nHere's my analysis: (a thread - 1/x)#bugbounty #bugbountytips",
+      "date": "May 22, 2024",
+      "media": "tweet-1793151229033640197.jpg",
+      "height": 486,
+      "width": 680
+    },
+    {
+      "id": "1753668854989951209",
+      "url": "https://x.com/shreyas_chavhan/status/1753668854989951209",
+      "text": "It's been 6 months (30 weeks) into bug bounties. \n\nTime spent hunting: 532 hours \nTime spent studying: 126 hours\n\nHere's what didn't work for me & what I'm planning to do about it: (thread 1/x)#bugbountytips #bugbounty",
+      "date": "February 3, 2024",
+      "media": "tweet-1753668854989951209.png",
+      "width": 726,
+      "height": 260
+    },
+    {
+      "id": "1784412741949907135",
+      "url": "https://x.com/shreyas_chavhan/status/1784412741949907135",
+      "text": "Sharing My Study Methodology as a Bug Bounty Hunter. I promised a friend of mine that I'll share my study methodology with them - thought if I'm gonna share it with them, why not make it public 🤷🏻‍♂️.\n\nLink 🔗: https://t.co/1ErSsFc3kC#BugBounty #bugbountytips #study",
+      "date": "April 28, 2024",
+      "media": "tweet-1784412741949907135.jpg",
+      "height": 900,
+      "width": 598
+    },
+    {
+      "id": "1773943354612744330",
+      "url": "https://x.com/shreyas_chavhan/status/1773943354612744330",
+      "text": "A few of you guys wanted me to share the notes I took when I read 5000 H1 reports last month. I just got reminded by a friend to share it (I almost forgot). Here it is:\n\nNotion Link: https://t.co/YAUXFDzRkv#bugbountytips #bugbounty",
+      "date": "March 30, 2024",
+      "media": "tweet-1773943354612744330.jpg",
+      "height": 680,
+      "width": 534
+    },
+    {
+      "id": "1810570528446361800",
+      "url": "https://x.com/shreyas_chavhan/status/1810570528446361800",
+      "text": "5th July 2023 - a year back: me saying it's very difficult 🫣, wasn't even sure I could make it far. 1 year later - ig i can say I made it far.#BugBounty",
+      "date": "July 9, 2024",
+      "media": "tweet-1810570528446361800.jpg",
+      "height": 1200,
+      "width": 540
+    }
+  ]
+}

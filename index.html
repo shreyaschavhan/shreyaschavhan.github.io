@@ -1207,7 +1207,8 @@
       date: 'essay',
       title: 'Year in Bug Bounties — from $0 to $25,700 in 12 months: stats, graphs, learnings, experiences, plan',
       tag: 'recap →',
-      url: 'https://shreyaschavhan.notion.site/Year-in-Bug-Bounties-from-0-to-25-700-in-12-months-Stats-Graphs-Learnings-Experiences-Plan-9ccb71a21f874d71be9e112a52620a80',
+      url: './blog/year-in-bug-bounties/',
+      local: true,
     },
     {
       date: 'methodology',
@@ -1251,7 +1252,7 @@
     const a = document.createElement('a');
     a.className = 'post';
     a.href = p.url;
-    a.target = '_blank'; a.rel = 'noopener';
+    if (!p.local) { a.target = '_blank'; a.rel = 'noopener'; }
     a.innerHTML = `<div class="date mono">${p.date}</div><div class="title">${p.title}</div><div class="read">${p.tag}</div>`;
     blogList.appendChild(a);
   });
