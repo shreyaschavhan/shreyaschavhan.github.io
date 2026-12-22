@@ -38,7 +38,7 @@ main{max-width:1000px;margin:0 auto;padding:0 var(--pad)}section{padding-top:cla
 .rows a{display:grid;grid-template-columns:104px 1fr auto;gap:24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none}.rows li:last-child a{border-bottom:1px solid var(--line)}
 .rows b{font-weight:500;font-size:18px;line-height:1.4;color:var(--ink);text-decoration:underline transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .15s}.rows a:hover b{text-decoration-color:var(--hot)}
 .d{display:block;margin-top:4px;max-width:58ch}.when{color:var(--dim);font-size:15px;line-height:1.7}.sc{color:var(--ink);font-size:18px;text-align:right}.sc small{display:block;color:var(--dim);font-size:13px}
-.posts a{padding:15px 0;grid-template-columns:104px 1fr}.txt{max-width:62ch}.txt p+p{margin-top:14px}.more{margin-top:18px}
+.posts a{padding:15px 0;grid-template-columns:104px 1fr}.more{margin-top:18px}
 .links{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}.links a{padding:3px 0;display:inline-block}footer{height:clamp(72px,12vh,130px)}
 @media(max-width:700px),(max-width:1000px) and (orientation:portrait){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:58svh;object-position:70% 100%}nav{gap:20px;padding-top:16px}.hi{position:static;max-width:none;padding:14px var(--pad) 0}.rows a{grid-template-columns:1fr auto;gap:4px 16px}.d{max-width:none}.rows .when{grid-column:1/-1}.posts a{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -47,7 +47,7 @@ main{max-width:1000px;margin:0 auto;padding:0 var(--pad)}section{padding-top:cla
 <body>
 <header>
 <canvas id="sky" width="1920" height="1200" role="img" aria-label="Night forest. A long-haired swordsman in a dark red haori swings a crimson blade, and its slash opens into a red aurora scattering ones and zeros."></canvas>
-<nav aria-label="Main"><a href="#cves">CVEs</a><a href="#writing">Writing</a><a href="#work">Work</a><a href="#contact">Contact</a><button id="pause" type="button" hidden>Pause sky</button></nav>
+<nav aria-label="Main"><a href="#cves">CVEs</a><a href="#writing">Writing</a><a href="#contact">Contact</a><button id="pause" type="button" hidden>Pause sky</button></nav>
 <div class="hi"><h1>Shreyas Chavhan</h1><p>Full-time bug bounty hunter. Four CVEs in Sonatype Nexus in 2026.</p><div class="go"><a class="mail" href="#contact">Email me</a><span>Open to global roles</span></div></div>
 </header>
 <main>
@@ -63,7 +63,6 @@ main{max-width:1000px;margin:0 auto;padding:0 var(--pad)}section{padding-top:cla
 <li><a href="./blog/a-bug-in-100-hours/"><span class="when">Dec 2024</span><span><b>Is it realistic to expect a bug in 100 hours?</b></span></a></li>
 <li><a href="./blog/4m-methodology/"><span class="when">Nov 2024</span><span><b>The 4M methodology for choosing bug bounty programs</b></span></a></li>
 </ul><p class="more"><a href="./blog/">All posts</a></p></section>
-<section id="work" class="txt"><h2>Work</h2><p>I hunt bug bounties full time. This is my fourth year. Before Nexus: 108+ reports across 40+ apps, including Microsoft, Stripe and Quora.</p><p>Previously I was a security engineer at AppSecure, where I tested web apps, Android apps and production LLM agents, and built the company’s report writer.</p></section>
 <section id="contact"><h2>Contact</h2><p>I work remotely from India and I’m open to global roles.</p><ul class="links"><li><a class="mail" href="https://www.linkedin.com/in/shreyaschavhan">Email</a></li><li><a href="https://github.com/shreyaschavhan" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://x.com/shreyas_chavhan" target="_blank" rel="noopener">X</a></li><li><a href="https://www.linkedin.com/in/shreyaschavhan" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://hackerone.com/shreyaschavhan" target="_blank" rel="noopener">HackerOne</a></li></ul></section>
 </main><footer></footer>
 <script>
