@@ -27,6 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="./article.css" />
+  <link rel="stylesheet" href="/blog/reactions.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,7 +74,7 @@
     <div class="hero-grid-bg" aria-hidden="true"></div>
     <div class="shell hero-shell">
       <div class="hero-copy">
-        <div class="eyebrow mono"><span class="eyebrow-line"></span> field notes · 01 · july 2023—june 2024</div>
+        <div class="eyebrow mono"><span class="eyebrow-line"></span> field notes · 01 · july 2023—june 2024 <span class="views" hidden></span></div>
         <h1><span class="hero-zero">$0</span><span class="hero-arrow" aria-hidden="true">→</span><span class="hero-total">$25.7k<sup>*</sup></span></h1>
         <p class="hero-title">One year in <span class="serif">bug bounties</span>.</p>
         <p class="hero-lede">Raw numbers, wrong turns, emotional whiplash, and lessons from first 12 months hunting in public.</p>
@@ -242,6 +243,7 @@
         <p>Results lag. Data helps. Rest matters. Depth beats frantic motion.</p>
       </div>
       <div class="end-actions">
+        <div class="like" data-post="year-in-bug-bounties" hidden><button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg><span>Like this post</span><span></span></button><small role="status"></small></div>
         <a class="button primary" href="../../#writing">more writing →</a>
         <a class="button" href="#top">back to top ↑</a>
       </div>
@@ -264,5 +266,6 @@
 
   <script src="./article-data.js"></script>
   <script src="./article.js"></script>
+  <script src="/blog/reactions.js"></script>
 </body>
 </html>

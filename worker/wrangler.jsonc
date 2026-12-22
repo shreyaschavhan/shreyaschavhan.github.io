@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "blog-reactions",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "SITE": "https://shreyaschavhan.github.io" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "blog-reactions", "database_id": "a954ea38-af3c-4ce6-b185-56a05fbd28e1", "migrations_dir": "migrations" }
+  ],
+  "ratelimits": [
+    { "name": "LIMIT", "namespace_id": "8931", "simple": { "limit": 30, "period": 60 } }
+  ]
+}

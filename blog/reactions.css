@@ -1,0 +1,10 @@
+.like { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.like[hidden], .views[hidden] { display: none; }
+.like button { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 10px 18px; border: 1px solid #45293f; border-radius: 6px; background: var(--bg-elev); color: var(--fg); font: 500 15px/1 Geist, system-ui, sans-serif; cursor: pointer; }
+.like button:hover { border-color: var(--accent); }
+.like svg { width: 18px; height: 18px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.like [aria-pressed="true"] svg { fill: var(--accent); }
+.like button span:last-child { color: var(--fg-dim); font-variant-numeric: tabular-nums; }
+.like small { color: var(--fg-dim); font-size: 14px; }
+body.post .like { margin-top: 56px; }
+.eyebrow .views::before { content: "· "; }
