@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Shreyas Chavhan — Offensive Security & AI/LLM Security Researcher</title>
-<meta name="description" content="Offensive security researcher. Authored CVE-2026-5189. Specializes in AI/LLM agent security." />
+<meta name="description" content="Offensive security researcher credited with four CVEs in Sonatype Nexus Repository, including CVE-2026-5189 (critical). Specializes in AI/LLM agent security." />
 
 <!-- Favicon: inline SVG (SC monogram on dark bg with coral accent dot) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23191614'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,Menlo,monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%23f5f2ea' letter-spacing='-1'%3ESC%3C/text%3E%3Ccircle cx='50' cy='14' r='5' fill='%23ff6f55'/%3E%3C/svg%3E" />
@@ -268,6 +268,16 @@
     font-family: var(--font-mono); font-size: 11px;
     color: var(--fg-dim); margin-top: 4px;
   }
+  .cve-more { list-style: none; margin: 16px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-sunk); }
+  .cve-more li + li { border-top: 1px solid var(--line); }
+  .cve-more a { display: grid; grid-template-columns: 64px 1fr auto; gap: 4px 28px; align-items: center; padding: 24px 28px; color: var(--fg); transition: background .15s; }
+  .cve-more a:hover { background: var(--bg-elev); }
+  .cve-more .n { font: italic 400 42px/1 var(--font-serif); color: var(--accent); }
+  .cve-more .t b { display: block; font-size: 17px; font-weight: 600; }
+  .cve-more .t span { display: block; margin-top: 4px; max-width: 64ch; color: var(--fg-dim); font-size: 14.5px; }
+  .cve-more .i { font-size: 12.5px; color: var(--accent); white-space: nowrap; }
+  .cve-note { margin: 14px 0 0; font-size: 12px; color: var(--fg-dim); }
+  @media (max-width: 800px) { .cve-more a { grid-template-columns: 52px 1fr; gap: 6px 16px; padding: 20px; } .cve-more .n { font-size: 34px; } .cve-more .i { grid-column: 2; } }
   .cve .body { padding: 48px 56px; }
   @media (max-width: 800px) { .cve .body { padding: 36px; } }
   .cve .cid {
@@ -738,8 +748,8 @@
   <div class="shell banner-inner">
     <span class="blink"></span>
     <span class="tag">CRITICAL · 9.8</span>
-    <span>CVE-2026-5189 — Pre-auth RCE chain in Sonatype Nexus Repository Manager</span>
-    <a class="arrow" href="#cve">disclosure →</a>
+    <span>CVE-2026-5189 — Pre-auth RCE in Sonatype Nexus Repository Manager</span>
+    <a class="arrow" href="#cve">all 4 cves →</a>
   </div>
 </div>
 
@@ -754,7 +764,7 @@
           I break <span class="it">production</span> systems before attackers do.
         </h1>
         <p class="lede">
-          Security researcher. I authored <em>CVE-2026-5189</em> — a source-level pre-auth RCE in Sonatype Nexus — and spend my weeks finding <em>criticals</em> on hardened, well-tested targets: cross-tenant takeovers, blind SQLi, full-read SSRF, multi-turn prompt-injection chains.
+          Security researcher. I found <em>four CVEs</em> in Sonatype Nexus, including a critical pre-auth RCE, and spend my weeks finding <em>criticals</em> on hardened, well-tested targets: cross-tenant takeovers, blind SQLi, full-read SSRF, multi-turn prompt-injection chains.
         </p>
         <div class="cta-row">
           <a class="btn primary" href="#resume">
@@ -776,7 +786,7 @@
         <div class="row"><span class="k">location</span><span class="v">Remote · India <span class="ok">●</span></span></div>
         <div class="row"><span class="k">role</span><span class="v">Security Engineer @ AppSecure</span></div>
         <div class="row"><span class="k">focus</span><span class="v">web · android · ai/llm · red team</span></div>
-        <div class="row"><span class="k">cves</span><span class="v"><span class="critical">1 critical (9.8)</span></span></div>
+        <div class="row"><span class="k">cves</span><span class="v"><span class="critical">4 · 1 critical (9.8)</span> · 3 high</span></div>
         <div class="row"><span class="k">reports</span><span class="v">115+ valid · 13 critical · 27 high</span></div>
         <div class="row"><span class="k">status</span><span class="v"><span class="ok">●</span> open to global roles</span></div>
       </div>
@@ -809,32 +819,50 @@
 <section id="cve">
   <div class="shell">
     <div class="sec-head">
-      <h2>A <span class="serif">critical</span> in the wild.</h2>
-      <div class="tag">§01 · <b>cve disclosure</b></div>
+      <h2>Four CVEs, one <span class="serif">critical</span>.</h2>
+      <div class="tag">§01 · <b>cve disclosures</b></div>
     </div>
 
     <div class="cve reveal">
       <div class="score">
         <div class="num">9.8</div>
-        <div class="lbl">CVSS · Critical</div>
+        <div class="lbl">CVSS 3.1 · Critical</div>
         <div class="sub">network / no auth / no UI</div>
       </div>
       <div class="body">
-        <div class="cid mono">CVE-2026-5189 · Sonatype Nexus Repository Manager</div>
-        <h3>Pre-authenticated Remote Code Execution chain in a globally-deployed artifact repository.</h3>
+        <div class="cid mono"><a href="https://www.cve.org/CVERecord?id=CVE-2026-5189" target="_blank" rel="noopener">CVE-2026-5189</a> · Sonatype Nexus Repository Manager</div>
+        <h3>Pre-authenticated Remote Code Execution in a globally-deployed artifact repository.</h3>
         <p>
-          A source-level RCE chain reaching Java deserialization through the request path — a system that sits at the center of global Java &amp; CI/CD pipelines. Discovered during independent research; coordinated disclosure with Sonatype.
+          A hardcoded credential in the internal database component gave an unauthenticated attacker read/write access to the database, and from there OS commands as the Nexus process user. It affects 3.0.0 through 3.70.5 when the non-default OrientDB binary listener is enabled.
         </p>
         <div class="tags mono">
           <span class="pill">source review</span>
-          <span class="pill">deserialization</span>
-          <span class="pill">java</span>
+          <span class="pill">hardcoded credential</span>
+          <span class="pill">cwe-798</span>
           <span class="pill">pre-auth</span>
           <span class="pill">supply chain</span>
           <span class="pill">ci/cd</span>
         </div>
       </div>
     </div>
+    <ul class="cve-more reveal">
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-136954" target="_blank" rel="noopener">
+        <span class="n">8.7</span>
+        <span class="t"><b>RCE via license upload</b><span>Crafted license files ran OS commands before validation: an incomplete fix for CVE-2026-10748. Needs the license-creation privilege.</span></span>
+        <span class="i mono">CVE-2026-136954 ↗</span>
+      </a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-17603" target="_blank" rel="noopener">
+        <span class="n">8.7</span>
+        <span class="t"><b>RCE via DataStore configuration API</b><span>Setting HikariCP’s connectionInitSql ran arbitrary SQL, reaching code execution on the default H2 database. Needs the datastore-update permission.</span></span>
+        <span class="i mono">CVE-2026-17603 ↗</span>
+      </a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-113370" target="_blank" rel="noopener">
+        <span class="n">7.7</span>
+        <span class="t"><b>SQL injection in a reindex task</b><span>A crafted filter in “Reindex Search Tables By Pattern” ran as SQL. Needs the task-creation privilege and a non-default setting.</span></span>
+        <span class="i mono">CVE-2026-113370 ↗</span>
+      </a></li>
+    </ul>
+    <p class="cve-note mono">Sonatype Nexus Repository 3 · scores below the lead are the vendor’s CVSS 4.0</p>
   </div>
 </section>
 
@@ -870,7 +898,7 @@
           <h3>Offensive Security Research</h3>
           <div class="co mono">independent · bug bounty · private programs</div>
           <ul>
-            <li><b>CVE-2026-5189 (9.8)</b> — pre-auth RCE chain in Sonatype Nexus Repository Manager.</li>
+            <li><b>Four CVEs in Sonatype Nexus Repository</b>: CVE-2026-5189 (pre-auth RCE, 9.8), CVE-2026-136954, CVE-2026-17603 and CVE-2026-113370.</li>
             <li><b>8 high-severity findings</b> (4 Critical, 4 High) across private programs in the past 90 days — 4 RCEs + full-read SSRF. Avg impact score <b>33.33 on HackerOne</b>.</li>
             <li><b>108+ vulnerability reports</b> across 40+ enterprise apps — Microsoft, Stripe, Quora. <b>41%</b> of validated findings rated High/Critical.</li>
             <li>Averted a platform-wide incident on <b>Quora</b> (400M+ MAU). Earned a <b>critical patch from Microsoft</b> by weaponizing an RCE despite scope limits.</li>
@@ -882,7 +910,7 @@
 
     <!-- Stats strip -->
     <div class="stats reveal">
-      <div class="stat"><div class="n">9.8<sup>★</sup></div><div class="l">cvss authored</div></div>
+      <div class="stat"><div class="n">9.8<sup>★</sup></div><div class="l">top cve · of 4</div></div>
       <div class="stat"><div class="n">115<sup>+</sup></div><div class="l">valid findings</div></div>
       <div class="stat"><div class="n">41<sup>%</sup></div><div class="l">high / critical rate</div></div>
       <div class="stat"><div class="n">400<sup>M</sup></div><div class="l">users protected</div></div>
@@ -939,7 +967,7 @@
 
           <h2>Professional Summary</h2>
           <p>
-            Offensive security researcher. Authored <span class="cve-chip">CVE-2026-5189</span> <b>CVSS 9.8 Critical</b> — a source-level Remote Code Execution chain in Sonatype Nexus Repository Manager, a widely-used artifact repository across global Java and CI/CD pipelines. Specializes in AI/LLM agent security — prompt injection, guardrail bypass, and privilege escalation in production LLM systems.
+            Offensive security researcher. Credited with four CVEs in Sonatype Nexus Repository Manager, including <span class="cve-chip">CVE-2026-5189</span> <b>CVSS 9.8 Critical</b>, a pre-authenticated Remote Code Execution. Nexus is a widely-used artifact repository across global Java and CI/CD pipelines. Specializes in AI/LLM agent security — prompt injection, guardrail bypass, and privilege escalation in production LLM systems.
           </p>
 
           <h2>Professional Experience</h2>
@@ -955,7 +983,10 @@
           <h3>Independent Security Research — Offensive Security Researcher</h3>
           <div class="he-when">Full-time: Aug 2023 – Sep 2025 · Part-time (alongside AppSecure): Mar 2026 – Present</div>
           <ul>
-            <li><span class="cve-chip">CVE-2026-5189</span><b>(9.8 Critical)</b> — pre-authenticated RCE chain in Sonatype Nexus Repository Manager.</li>
+            <li><span class="cve-chip">CVE-2026-5189</span><b>(9.8 Critical)</b> — pre-authenticated RCE in Sonatype Nexus Repository Manager.</li>
+            <li><span class="cve-chip">CVE-2026-136954</span><b>(8.7 High)</b> — RCE via license upload in Nexus Repository 3.</li>
+            <li><span class="cve-chip">CVE-2026-17603</span><b>(8.7 High)</b> — RCE via the DataStore configuration API in Nexus Repository 3.</li>
+            <li><span class="cve-chip">CVE-2026-113370</span><b>(7.7 High)</b> — SQL injection in a Nexus Repository 3 reindex task.</li>
             <li>8 high-severity findings (4 Critical, 4 High) across private programs in the past 90 days, incl. 4 RCEs and a full-read SSRF — avg impact <b>33.33 on HackerOne</b>.</li>
             <li>Submitted <b>108+ vulnerability reports</b> (Aug 2023 – Sep 2025) across 40+ enterprise apps, working with Fortune 500 programs incl. Microsoft, Stripe, and Quora. <b>41%</b> of validated findings High or Critical.</li>
             <li>Averted a platform-wide incident on <b>Quora</b> (400M+ MAU). Earned a critical patch from <b>Microsoft</b> by weaponizing an RCE despite scope limits.</li>
