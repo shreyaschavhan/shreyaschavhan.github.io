@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field notes — Shreyas Chavhan</title>
+<meta name="description" content="Bug bounty methods, techniques and lessons by Shreyas Chavhan, written as I learn them.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0e0b09">
+<link rel="canonical" href="https://shreyaschavhan.github.io/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Field notes — Shreyas Chavhan">
+<meta property="og:description" content="Bug bounty methods, techniques and lessons by Shreyas Chavhan, written as I learn them.">
+<meta property="og:url" content="https://shreyaschavhan.github.io/blog/">
+<meta property="og:image" content="https://shreyaschavhan.github.io/assets/blog/bit-shifting-blind-sqli/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@shreyas_chavhan">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23191614'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%23f5f1ec'%3ESC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="/blog/blog.css">
+<script src="/blog/blog.js" defer></script>
+</head>
+<body class="index">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Primary"><div class="wrap">
+<a class="brand" href="/">shreyas chavhan</a><a href="/blog/" aria-current="page">blog</a>
+<span class="offset" aria-hidden="true"></span>
+</div></nav>
+<header class="hero"><canvas id="hex" aria-hidden="true"></canvas><div class="wrap">
+<h1>Field <em>notes</em></h1>
+<p>Bug bounty methods, techniques and lessons, written as I learn them.</p>
+</div></header>
+<main id="main" class="wrap">
+<div class="find" hidden><label for="q">Filter posts</label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="sql, notes, 2024"><kbd>/</kbd></div>
+<section class="year"><h2>2025</h2><ol><li><a class="row" href="/blog/bit-shifting-blind-sqli/"><time datetime="2025-07-24">24 Jul</time><span class="row-title">Using Bit Shifting &amp; Bit Masking to Optimize Blind SQL Extraction (8 requests per character)</span><span class="row-meta">technical · 4 min</span></a></li>
+<li><a class="row" href="/blog/top-hacker-interviews/"><time datetime="2025-07-03">03 Jul</time><span class="row-title">I studied 170+ hrs of top hacker interviews to understand what I was doing wrong. Here’s what I learnt and what I’m planning to do about it:</span><span class="row-meta">journey · featured · 24 min</span></a></li></ol></section>
+<section class="year"><h2>2024</h2><ol><li><a class="row" href="/blog/a-bug-in-100-hours/"><time datetime="2024-12-07">07 Dec</time><span class="row-title">Is it realistic to expect a bug in 100 hrs? What if I failed at finding a bug in 100 hrs? How should I analyze and learn from that failure?</span><span class="row-meta">faq · 4 min</span></a></li>
+<li><a class="row" href="/blog/4m-methodology/"><time datetime="2024-11-20">20 Nov</time><span class="row-title">The 4M Methodology for Choosing the Right Bug Bounty Programs to Hunt On: [Cross-Applying Finance to Bug Bounties]</span><span class="row-meta">featured · journey · 11 min</span></a></li>
+<li><a class="row" href="/blog/h1-report-notes-shared/"><time datetime="2024-09-18">18 Sept</time><span class="row-title">H1 Report Notes - Shreyas Chavhan (Shared)</span><span class="row-meta">notes · 2 min</span></a></li>
+<li><a class="row" href="/blog/bug-bounty-notes/"><time datetime="2024-09-11">11 Sept</time><span class="row-title">Bug Bounty Notes</span><span class="row-meta">notes · 1 min</span></a></li>
+<li><a class="row" href="/blog/year-in-bug-bounties/"><time datetime="2024-07-11">11 Jul</time><span class="row-title">Year in Bug Bounties - from 0 to $25,700* in 12 months (Stats, Graphs, Learnings, Experiences &amp; Plans!)</span><span class="row-meta">journey · featured · review · 43 min</span></a></li>
+<li><a class="row" href="/blog/still-not-finding-bugs/"><time datetime="2024-05-12">12 May</time><span class="row-title">Answering FAQ - “It’s been months/year &amp; I’m still not finding bugs. What do I do?”</span><span class="row-meta">faq · opinion · 7 min</span></a></li>
+<li><a class="row" href="/blog/study-methodology/"><time datetime="2024-04-28">28 Apr</time><span class="row-title">My Study Methodology as a Bug Bounty Hunter</span><span class="row-meta">featured · journey · 8 min</span></a></li>
+<li><a class="row" href="/blog/roadmap-first-8-months/"><time datetime="2024-04-07">07 Apr</time><span class="row-title">Roadmap I followed to make 15,000+$ Bounties in my first 8 months of starting out and my journey</span><span class="row-meta">journey · featured · 11 min</span></a></li>
+<li><a class="row" href="/blog/h1-report-notes/"><time datetime="2024-04-06">06 Apr</time><span class="row-title">H1 Report Notes - Shreyas Chavhan</span><span class="row-meta">notes · 1 min</span></a></li></ol></section>
+<p class="none" role="status" hidden>No posts match that filter.</p>
+</main>
+<footer class="foot"><div class="wrap"><p>Connect with me</p><ul><li><a href="https://twitter.com/shreyas_chavhan" target="_blank" rel="noopener noreferrer">X</a></li><li><a href="https://www.instagram.com/its.me.shreyas" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.linkedin.com/in/shreyaschavhan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://hackerone.com/shreyaschavhan" target="_blank" rel="noopener noreferrer">HackerOne</a></li><li><a href="https://paypal.me/shreyaschavhan" target="_blank" rel="noopener noreferrer">PayPal</a></li></ul></div></footer>
+</body>
+</html>

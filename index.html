@@ -982,14 +982,14 @@
   <div class="shell">
     <div class="sec-head">
       <h2>Writing &amp; <span class="serif">signal</span>.</h2>
-      <div class="tag">§05 · <b>blog</b> — shreyaschavhan.notion.site</div>
+      <div class="tag">§05 · <b>blog</b> — field notes</div>
     </div>
     <div class="blog reveal" id="blogList">
       <!-- filled by JS -->
     </div>
     <div style="margin-top:20px; text-align:right">
-      <a class="mono" style="font-size:12.5px" href="https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17" target="_blank" rel="noopener">
-        full blog on notion →
+      <a class="mono" style="font-size:12.5px" href="./blog/">
+        all posts →
       </a>
     </div>
   </div>
@@ -1058,9 +1058,9 @@
         <div><div class="k">linkedin</div><div class="v">in/shreyaschavhan</div></div>
         <div style="color:var(--fg-faint)">→</div>
       </a>
-      <a class="soc" href="https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17" target="_blank" rel="noopener">
+      <a class="soc" href="./blog/">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-        <div><div class="k">blog</div><div class="v">notion · security &amp; research</div></div>
+        <div><div class="k">blog</div><div class="v">field notes · security &amp; research</div></div>
         <div style="color:var(--fg-faint)">→</div>
       </a>
       <a class="soc" id="socMail" href="#">
@@ -1201,51 +1201,15 @@
     reposGrid.appendChild(a);
   });
 
-  // Real posts from shreyaschavhan.notion.site
+  // Posts live in /blog (built by scripts/build-blog.mjs)
   const posts = [
-    {
-      date: 'essay',
-      title: 'Year in Bug Bounties — from $0 to $25,700 in 12 months: stats, graphs, learnings, experiences, plan',
-      tag: 'recap →',
-      url: './blog/year-in-bug-bounties/',
-      local: true,
-    },
-    {
-      date: 'methodology',
-      title: 'The 4M Methodology for choosing the right bug bounty programs to hunt on — cross-applying finance to bug bounty',
-      tag: 'strategy →',
-      url: 'https://shreyaschavhan.notion.site/The-4M-Methodology-for-Choosing-the-Right-Bug-Bounty-Programs-to-Hunt-On-Cross-Applying-Finance-to-144a53e43119800e87e0d1039235c6c9',
-    },
-    {
-      date: 'notes',
-      title: 'Bug Bounty Notes — running log of techniques, payloads and war stories',
-      tag: 'notes →',
-      url: 'https://shreyaschavhan.notion.site/Bug-Bounty-Notes-4d22dc25c265458f8826d2d09820c050',
-    },
-    {
-      date: 'writeup',
-      title: 'Stored XSS with CSP bypass — how we popped it on day two of hunting',
-      tag: 'web →',
-      url: 'https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17',
-    },
-    {
-      date: 'writeup',
-      title: '8-bit SQL injection — finding blind SQLi on a WAF-protected target, byte by byte',
-      tag: 'web →',
-      url: 'https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17',
-    },
-    {
-      date: 'lessons',
-      title: '1,000+ hours into bug bounties — 59 lessons I\'ve been telling myself since day one',
-      tag: 'essay →',
-      url: 'https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17',
-    },
-    {
-      date: 'notes',
-      title: 'Python for Bug Bounty Hunters & Web Hackers',
-      tag: 'notes →',
-      url: 'https://shreyaschavhan.notion.site/Shreyas-Chavhan-Blog-3921d456a8e344adb7c779d4258b8c17',
-    },
+    { date: 'technical', title: 'Using Bit Shifting &amp; Bit Masking to optimize blind SQL extraction (8 requests per character)', tag: 'web →', url: './blog/bit-shifting-blind-sqli/', local: true },
+    { date: 'journey', title: 'I studied 170+ hrs of top hacker interviews to understand what I was doing wrong', tag: 'essay →', url: './blog/top-hacker-interviews/', local: true },
+    { date: 'faq', title: 'Is it realistic to expect a bug in 100 hrs?', tag: 'faq →', url: './blog/a-bug-in-100-hours/', local: true },
+    { date: 'methodology', title: 'The 4M Methodology for choosing the right bug bounty programs to hunt on — cross-applying finance to bug bounty', tag: 'strategy →', url: './blog/4m-methodology/', local: true },
+    { date: 'essay', title: 'Year in Bug Bounties — from $0 to $25,700 in 12 months: stats, graphs, learnings, experiences, plan', tag: 'recap →', url: './blog/year-in-bug-bounties/', local: true },
+    { date: 'methodology', title: 'My study methodology as a bug bounty hunter', tag: 'learning →', url: './blog/study-methodology/', local: true },
+    { date: 'journey', title: 'Roadmap I followed to make $15,000+ in bounties in my first 8 months', tag: 'roadmap →', url: './blog/roadmap-first-8-months/', local: true },
   ];
   const blogList = document.getElementById('blogList');
   posts.forEach(p => {
