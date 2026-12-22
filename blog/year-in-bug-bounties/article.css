@@ -1,23 +1,23 @@
 :root {
-  --bg: oklch(0.14 0.01 60);
-  --bg-elev: oklch(0.17 0.012 60);
-  --bg-sunk: oklch(0.105 0.008 60);
-  --fg: oklch(0.96 0.005 80);
-  --fg-dim: oklch(0.70 0.01 70);
-  --fg-faint: oklch(0.48 0.01 70);
-  --line: oklch(0.25 0.01 60);
-  --line-bright: oklch(0.35 0.012 60);
-  --accent: oklch(0.72 0.17 28);
-  --accent-soft: oklch(0.45 0.10 28);
-  --link: oklch(0.80 0.10 200);
+  --bg: #08030a;
+  --bg-elev: #1a0e1b;
+  --bg-sunk: #050206;
+  --fg: #f8f0f4;
+  --fg-dim: #b09caa;
+  --fg-faint: #8f7a89;
+  --line: #2a1728;
+  --line-bright: #45293f;
+  --accent: #ff8f66;
+  --accent-soft: #8a3a4c;
+  --link: #ffb79c;
   --ok: oklch(0.78 0.13 145);
   --warn: oklch(0.80 0.16 70);
   --bad: oklch(0.68 0.20 25);
   --cyan: oklch(0.78 0.14 210);
   --violet: oklch(0.74 0.17 295);
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: Geist, 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
-  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-serif: Newsreader, Georgia, serif;
   --shell: 1240px;
   --gutter: clamp(20px, 4vw, 44px);
 }
@@ -649,3 +649,6 @@ footer { padding: 34px 0 46px; border-top: 1px solid var(--line); }
   .js .reveal { opacity: 1; transform: none; }
   .raw-table, .source-gallery { break-inside: avoid; }
 }
+
+/* keep "bug bounties" on one line */
+@media (min-width: 1100px) { .hero-title { font-size: 54px; white-space: nowrap; } }

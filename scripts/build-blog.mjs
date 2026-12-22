@@ -305,7 +305,7 @@ const shell = ({ title, desc, url, image, type, cls, main }) => `<!doctype html>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0e0b09">
+<meta name="theme-color" content="#150414">
 <link rel="canonical" href="${SITE}${url}">
 <meta property="og:type" content="${type}">
 <meta property="og:title" content="${esc(title)}">
@@ -316,15 +316,15 @@ ${image ? `<meta property="og:image" content="${SITE}${image}">\n<meta name="twi
 <link rel="icon" type="image/svg+xml" href="${FAV}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="/blog/blog.css">
 <script src="/blog/blog.js" defer></script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="nav" aria-label="Primary"><div class="wrap">
-<a class="brand" href="/">shreyas chavhan</a><a href="/blog/"${cls === 'index' ? ' aria-current="page"' : ''}>blog</a>
-<span class="offset" aria-hidden="true"></span>
+<a class="brand" href="/">Shreyas Chavhan</a><a href="/blog/"${cls === 'index' ? ' aria-current="page"' : ''}>Blog</a>
+${cls === 'index' ? '<button id="pause" type="button" hidden>Pause sky</button>' : '<span class="offset" aria-hidden="true"></span>'}
 </div></nav>
 ${main}
 <footer class="foot"><div class="wrap"><p>Connect with me</p><ul>${SOCIAL.map(([n, u]) => `<li>${link(u, n)}</li>`).join('')}</ul></div></footer>
@@ -339,8 +339,8 @@ function indexPage(posts) {
   return shell({
     title: 'Field notes — Shreyas Chavhan', type: 'website', url: '/blog/', cls: 'index', image: posts.find((p) => p.cover)?.cover,
     desc: 'Bug bounty methods, techniques and lessons by Shreyas Chavhan, written as I learn them.',
-    main: `<header class="hero"><canvas id="hex" aria-hidden="true"></canvas><div class="wrap">
-<h1>Field <em>notes</em></h1>
+    main: `<header class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="wrap">
+<h1>Field notes</h1>
 <p>Bug bounty methods, techniques and lessons, written as I learn them.</p>
 </div></header>
 <main id="main" class="wrap">
