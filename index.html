@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Shreyas Chavhan — Offensive Security & AI/LLM Security Researcher</title>
-<meta name="description" content="Offensive security researcher credited with four CVEs in Sonatype Nexus Repository, including CVE-2026-5189 (critical). Specializes in AI/LLM agent security." />
-
-<!-- Favicon: inline SVG (SC monogram on dark bg with coral accent dot) -->
+<title>Shreyas Chavhan</title>
+<meta name="description" content="Security engineer at AppSecure and independent vulnerability researcher. Four CVEs in Sonatype Nexus Repository in 2026." />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23191614'/%3E%3Ctext x='32' y='42' font-family='ui-monospace,Menlo,monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%23f5f2ea' letter-spacing='-1'%3ESC%3C/text%3E%3Ccircle cx='50' cy='14' r='5' fill='%23ff6f55'/%3E%3C/svg%3E" />
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%23191614'/%3E%3Ctext x='90' y='120' font-family='ui-monospace,Menlo,monospace' font-size='88' font-weight='700' text-anchor='middle' fill='%23f5f2ea' letter-spacing='-3'%3ESC%3C/text%3E%3Ccircle cx='140' cy='42' r='14' fill='%23ff6f55'/%3E%3C/svg%3E" />
-<meta name="theme-color" content="#191614" />
-
+<meta property="og:title" content="Shreyas Chavhan" />
+<meta property="og:description" content="Security engineer and vulnerability researcher. Four CVEs in Sonatype Nexus Repository in 2026." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#150414" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4NJMY5MRXY"></script>
 <script>
@@ -19,1317 +19,161 @@
   gtag('js', new Date());
   gtag('config', 'G-4NJMY5MRXY');
 </script>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-
-<script>
-/*EDITMODE-BEGIN*/const TWEAKS={
-  "accent":"coral",
-  "density":"comfortable",
-  "heroVariant":"terminal",
-  "showCveBanner":true,
-  "mono":"JetBrains Mono"
-}/*EDITMODE-END*/;
-</script>
-
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: oklch(0.14 0.01 60);
-    --bg-elev: oklch(0.17 0.012 60);
-    --bg-sunk: oklch(0.11 0.008 60);
-    --fg: oklch(0.96 0.005 80);
-    --fg-dim: oklch(0.70 0.01 70);
-    --fg-faint: oklch(0.48 0.01 70);
-    --line: oklch(0.25 0.01 60);
-    --line-bright: oklch(0.35 0.012 60);
-    --accent: oklch(0.72 0.17 28);   /* coral */
-    --accent-dim: oklch(0.42 0.10 28);
-    --link: oklch(0.80 0.10 200);
-    --ok: oklch(0.78 0.13 145);
-    --crit: oklch(0.68 0.20 25);
-
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
-    --font-serif: 'Instrument Serif', Georgia, serif;
-
-    --w: 1120px;
-    --gutter: clamp(20px, 4vw, 40px);
-  }
-
-  [data-accent="cyan"]   { --accent: oklch(0.78 0.14 210); --accent-dim: oklch(0.45 0.10 210); }
-  [data-accent="lime"]   { --accent: oklch(0.82 0.17 130); --accent-dim: oklch(0.48 0.10 130); }
-  [data-accent="amber"]  { --accent: oklch(0.80 0.16 70);  --accent-dim: oklch(0.48 0.10 70);  }
-  [data-accent="violet"] { --accent: oklch(0.74 0.17 295); --accent-dim: oklch(0.45 0.10 295); }
-  [data-accent="bone"]   { --accent: oklch(0.96 0.005 80); --accent-dim: oklch(0.60 0.005 80); }
-
-  [data-density="dense"] { --row-pad: 10px; --sec-pad: 80px; }
-  [data-density="comfortable"] { --row-pad: 16px; --sec-pad: 120px; }
-  [data-density="roomy"] { --row-pad: 24px; --sec-pad: 160px; }
-
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); }
-  body {
-    font-family: var(--font-sans);
-    font-size: 16px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    font-feature-settings: "ss01","cv11";
-  }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { color: var(--accent); }
-
-  .mono { font-family: var(--font-mono); font-feature-settings: "zero","ss02"; }
-  .serif { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
-
-  /* -------- Layout -------- */
-  .shell { max-width: var(--w); margin: 0 auto; padding: 0 var(--gutter); }
-
-  /* -------- Nav -------- */
-  .nav {
-    position: sticky; top: 0; z-index: 50;
-    backdrop-filter: blur(12px);
-    background: color-mix(in oklch, var(--bg) 78%, transparent);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav-inner {
-    display: flex; align-items: center; gap: 20px;
-    height: 56px;
-    font-family: var(--font-mono); font-size: 13px;
-  }
-  .nav-brand { display: flex; align-items: center; gap: 10px; color: var(--fg); }
-  .nav-brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 12px var(--ok); }
-  .nav-brand b { font-weight: 600; letter-spacing: -0.01em; }
-  .nav-brand .sep { color: var(--fg-faint); }
-  .nav-spacer { flex: 1; }
-  .nav a.link { color: var(--fg-dim); padding: 4px 8px; border-radius: 4px; }
-  .nav a.link:hover { color: var(--fg); background: var(--bg-elev); }
-  .nav .cta {
-    color: var(--bg); background: var(--fg);
-    padding: 6px 12px; border-radius: 4px; font-weight: 600;
-  }
-  .nav .cta:hover { background: var(--accent); color: var(--bg); }
-
-  @media (max-width: 720px) { .nav .link.hide-sm { display: none; } }
-
-  /* -------- CVE Banner -------- */
-  .banner {
-    border-bottom: 1px solid var(--line);
-    background: linear-gradient(to right, color-mix(in oklch, var(--accent) 8%, var(--bg)), var(--bg));
-    font-family: var(--font-mono); font-size: 12.5px;
-  }
-  .banner-inner { display: flex; align-items: center; gap: 16px; height: 36px; color: var(--fg-dim); }
-  .banner .tag {
-    background: var(--accent); color: var(--bg);
-    padding: 2px 8px; border-radius: 3px; font-weight: 700; letter-spacing: 0.02em;
-    font-size: 10.5px;
-  }
-  .banner .blink { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); animation: blink 1.8s ease-in-out infinite; }
-  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-  .banner .arrow { margin-left: auto; color: var(--accent); }
-
-  /* -------- Hero -------- */
-  .hero { padding: 80px 0 40px; }
-  .hero .kicker {
-    font-family: var(--font-mono); font-size: 12px;
-    color: var(--fg-faint); letter-spacing: 0.08em; text-transform: uppercase;
-    display: flex; gap: 10px; align-items: center; margin-bottom: 28px;
-  }
-  .hero .kicker .bar { width: 24px; height: 1px; background: var(--fg-faint); }
-
-  .hero h1 {
-    font-family: var(--font-sans);
-    font-size: clamp(40px, 6.6vw, 80px);
-    line-height: 0.98;
-    letter-spacing: -0.035em;
-    font-weight: 600;
-    margin: 0 0 28px;
-    max-width: 14ch;
-  }
-  .hero h1 .it { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--fg-dim); }
-
-  .hero .lede {
-    max-width: 54ch; font-size: 18px; color: var(--fg-dim);
-    line-height: 1.5; margin: 0 0 36px;
-  }
-  .hero .lede em { color: var(--fg); font-style: normal; font-weight: 500; }
-
-  .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: end; }
-  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
-
-  .hero-meta {
-    font-family: var(--font-mono); font-size: 13px;
-    border-left: 1px solid var(--line-bright);
-    padding: 4px 0 4px 20px;
-    display: grid; gap: 10px;
-  }
-  .hero-meta .row { display: grid; grid-template-columns: 100px 1fr; gap: 12px; color: var(--fg-dim); }
-  .hero-meta .row .k { color: var(--fg-faint); }
-  .hero-meta .row .v { color: var(--fg); }
-  .hero-meta .row .v .ok { color: var(--ok); }
-  .hero-meta .row .v .critical { color: var(--accent); font-weight: 600; }
-
-  /* Terminal (hero variant) */
-  .terminal {
-    background: var(--bg-sunk);
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    font-family: var(--font-mono); font-size: 13px;
-    overflow: hidden;
-    box-shadow: 0 1px 0 oklch(0.20 0.01 60), 0 20px 40px -20px rgba(0,0,0,.6);
-  }
-  .terminal .tbar {
-    display: flex; align-items: center; gap: 8px;
-    padding: 10px 14px;
-    background: var(--bg-elev); border-bottom: 1px solid var(--line);
-    font-size: 11.5px; color: var(--fg-faint);
-  }
-  .terminal .tbar .d { width: 10px; height: 10px; border-radius: 50%; background: var(--line-bright); }
-  .terminal .tbar .d.r { background: oklch(0.6 0.14 25); }
-  .terminal .tbar .d.y { background: oklch(0.78 0.14 80); }
-  .terminal .tbar .d.g { background: oklch(0.72 0.14 140); }
-  .terminal .tbar .t { margin-left: 10px; }
-  .terminal .tbody { padding: 20px 22px; color: var(--fg-dim); line-height: 1.75; }
-  .terminal .prompt { color: var(--ok); }
-  .terminal .flag { color: var(--accent); }
-  .terminal .com { color: var(--fg-faint); }
-  .terminal .val { color: var(--fg); }
-  .terminal .cursor { display: inline-block; width: 8px; height: 1em; background: var(--fg); vertical-align: -2px; animation: curs 1s steps(2) infinite; }
-  @keyframes curs { 50% { opacity: 0; } }
-
-  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-  .btn {
-    font-family: var(--font-mono); font-size: 13px;
-    padding: 10px 16px; border-radius: 4px;
-    border: 1px solid var(--line-bright);
-    background: var(--bg-elev); color: var(--fg);
-    display: inline-flex; align-items: center; gap: 8px;
-    cursor: pointer;
-    transition: all .15s;
-  }
-  .btn:hover { border-color: var(--accent); color: var(--accent); }
-  .btn.primary {
-    background: var(--fg); color: var(--bg); border-color: var(--fg);
-    font-weight: 600;
-  }
-  .btn.primary:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  .btn svg { width: 14px; height: 14px; }
-
-  /* -------- Section scaffolding -------- */
-  section { padding: var(--sec-pad, 120px) 0; border-top: 1px solid var(--line); }
-  .sec-head {
-    display: flex; align-items: baseline; justify-content: space-between;
-    gap: 20px; margin-bottom: 56px;
-    flex-wrap: wrap;
-  }
-  .sec-head h2 {
-    font-family: var(--font-sans);
-    font-size: clamp(28px, 3.4vw, 42px);
-    letter-spacing: -0.02em; font-weight: 600; margin: 0;
-  }
-  .sec-head h2 .serif { color: var(--fg-dim); }
-  .sec-head .tag {
-    font-family: var(--font-mono); font-size: 11.5px;
-    color: var(--fg-faint); letter-spacing: 0.1em; text-transform: uppercase;
-  }
-  .sec-head .tag b { color: var(--accent); font-weight: 600; }
-
-  /* -------- CVE Spotlight -------- */
-  .cve {
-    display: grid; grid-template-columns: auto 1fr;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    overflow: hidden;
-    background: linear-gradient(135deg, color-mix(in oklch, var(--accent) 10%, var(--bg-sunk)), var(--bg-sunk));
-  }
-  @media (max-width: 800px) { .cve { grid-template-columns: 1fr; } }
-  .cve .score {
-    padding: 48px 56px;
-    border-right: 1px solid var(--line);
-    display: flex; flex-direction: column; justify-content: center; align-items: center;
-    min-width: 280px;
-    background: color-mix(in oklch, var(--accent) 5%, var(--bg-sunk));
-  }
-  @media (max-width: 800px) { .cve .score { border-right: none; border-bottom: 1px solid var(--line); padding: 36px; } }
-  .cve .score .num {
-    font-family: var(--font-serif); font-style: italic; font-weight: 400;
-    font-size: 120px; line-height: 0.9;
-    color: var(--accent);
-    letter-spacing: -0.04em;
-  }
-  .cve .score .lbl {
-    font-family: var(--font-mono); font-size: 11px;
-    color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase;
-    margin-top: 8px; font-weight: 600;
-  }
-  .cve .score .sub {
-    font-family: var(--font-mono); font-size: 11px;
-    color: var(--fg-dim); margin-top: 4px;
-  }
-  .cve-more { list-style: none; margin: 16px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-sunk); }
-  .cve-more li + li { border-top: 1px solid var(--line); }
-  .cve-more a { display: grid; grid-template-columns: 64px 1fr auto; gap: 4px 28px; align-items: center; padding: 24px 28px; color: var(--fg); transition: background .15s; }
-  .cve-more a:hover { background: var(--bg-elev); }
-  .cve-more .n { font: italic 400 42px/1 var(--font-serif); color: var(--accent); }
-  .cve-more .t b { display: block; font-size: 17px; font-weight: 600; }
-  .cve-more .t span { display: block; margin-top: 4px; max-width: 64ch; color: var(--fg-dim); font-size: 14.5px; }
-  .cve-more .i { font-size: 12.5px; color: var(--accent); white-space: nowrap; }
-  .cve-note { margin: 14px 0 0; font-size: 12px; color: var(--fg-dim); }
-  @media (max-width: 800px) { .cve-more a { grid-template-columns: 52px 1fr; gap: 6px 16px; padding: 20px; } .cve-more .n { font-size: 34px; } .cve-more .i { grid-column: 2; } }
-  .cve .body { padding: 48px 56px; }
-  @media (max-width: 800px) { .cve .body { padding: 36px; } }
-  .cve .cid {
-    font-family: var(--font-mono); font-size: 13px;
-    color: var(--accent); letter-spacing: 0.02em;
-    margin-bottom: 12px; font-weight: 600;
-  }
-  .cve h3 {
-    font-family: var(--font-sans);
-    font-size: clamp(22px, 2.4vw, 30px);
-    line-height: 1.15; letter-spacing: -0.02em;
-    font-weight: 600; margin: 0 0 16px;
-  }
-  .cve p { color: var(--fg-dim); margin: 0 0 20px; max-width: 58ch; }
-  .cve .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
-  .cve .pill {
-    font-family: var(--font-mono); font-size: 11px;
-    padding: 4px 10px; border-radius: 3px;
-    border: 1px solid var(--line-bright);
-    color: var(--fg-dim);
-  }
-
-  /* -------- Experience -------- */
-  .exp { display: grid; gap: 0; }
-  .exp-row {
-    display: grid; grid-template-columns: 200px 1fr;
-    gap: 40px; padding: var(--row-pad, 16px) 0;
-    border-top: 1px dashed var(--line);
-  }
-  .exp-row:first-child { border-top: none; }
-  @media (max-width: 720px) { .exp-row { grid-template-columns: 1fr; gap: 12px; } }
-  .exp-row .meta { padding-top: 6px; }
-  .exp-row .meta .role {
-    font-family: var(--font-mono); font-size: 11.5px;
-    color: var(--fg-faint); letter-spacing: 0.05em; text-transform: uppercase;
-    margin-bottom: 6px;
-  }
-  .exp-row .meta .when {
-    font-family: var(--font-mono); font-size: 12px;
-    color: var(--fg-dim);
-  }
-  .exp-row .body h3 {
-    font-family: var(--font-sans); font-size: 22px; font-weight: 600;
-    letter-spacing: -0.01em; margin: 0 0 4px;
-  }
-  .exp-row .body .co {
-    font-family: var(--font-mono); font-size: 12.5px;
-    color: var(--fg-faint); margin-bottom: 16px;
-  }
-  .exp-row .body ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
-  .exp-row .body ul li {
-    color: var(--fg-dim); font-size: 15px; line-height: 1.5;
-    padding-left: 22px; position: relative;
-  }
-  .exp-row .body ul li::before {
-    content: "▸"; color: var(--accent); font-family: var(--font-mono); font-size: 11px;
-    position: absolute; left: 0; top: 2px;
-  }
-  .exp-row .body ul li b { color: var(--fg); font-weight: 600; }
-
-  /* -------- Stats strip -------- */
-  .stats {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    gap: 1px; background: var(--line);
-    border: 1px solid var(--line);
-    border-radius: 8px; overflow: hidden;
-    margin-top: 56px;
-  }
-  @media (max-width: 700px) { .stats { grid-template-columns: repeat(2, 1fr); } }
-  .stat { background: var(--bg-sunk); padding: 28px 24px; }
-  .stat .n {
-    font-family: var(--font-serif); font-style: italic;
-    font-size: 48px; line-height: 1; color: var(--fg);
-    letter-spacing: -0.02em; margin-bottom: 10px;
-  }
-  .stat .n sup { font-size: 0.5em; color: var(--accent); vertical-align: super; margin-left: 4px; }
-  .stat .l {
-    font-family: var(--font-mono); font-size: 11.5px;
-    color: var(--fg-faint); letter-spacing: 0.06em; text-transform: uppercase;
-  }
-
-  /* -------- Repos -------- */
-  .repos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  @media (max-width: 760px) { .repos { grid-template-columns: 1fr; } }
-  .repo {
-    display: block;
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    padding: 24px;
-    background: var(--bg-sunk);
-    transition: all .15s;
-    color: var(--fg);
-  }
-  .repo:hover {
-    border-color: var(--accent);
-    background: var(--bg-elev);
-    transform: translateY(-2px);
-  }
-  .repo .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-  .repo .name {
-    font-family: var(--font-mono); font-size: 14px; font-weight: 600;
-    color: var(--fg);
-    display: flex; align-items: center; gap: 8px;
-  }
-  .repo:hover .name { color: var(--accent); }
-  .repo .name .slash { color: var(--fg-faint); font-weight: 400; }
-  .repo .stars {
-    font-family: var(--font-mono); font-size: 12px;
-    color: var(--fg-dim);
-    display: flex; align-items: center; gap: 4px;
-  }
-  .repo .stars svg { width: 12px; height: 12px; fill: var(--fg-dim); }
-  .repo .desc { color: var(--fg-dim); font-size: 14px; line-height: 1.5; margin: 0 0 16px; min-height: 3em; }
-  .repo .footer {
-    display: flex; align-items: center; gap: 16px;
-    font-family: var(--font-mono); font-size: 11.5px; color: var(--fg-faint);
-  }
-  .repo .lang { display: flex; align-items: center; gap: 6px; }
-  .repo .lang .d { width: 8px; height: 8px; border-radius: 50%; }
-
-  /* -------- Resume viewer -------- */
-  .resume-wrap { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-sunk); }
-  .resume-bar {
-    display: flex; align-items: center;
-    padding: 10px 14px; background: var(--bg-elev);
-    border-bottom: 1px solid var(--line);
-    gap: 14px;
-    font-family: var(--font-mono); font-size: 12px;
-  }
-  .resume-bar .path { color: var(--fg-faint); flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .resume-bar .tabs { display: flex; gap: 4px; }
-  .resume-tab {
-    font-family: var(--font-mono); font-size: 12px;
-    padding: 5px 10px; border-radius: 3px;
-    background: transparent; color: var(--fg-dim); border: none; cursor: pointer;
-  }
-  .resume-tab[data-active="true"] { background: var(--fg); color: var(--bg); }
-  .resume-actions { display: flex; gap: 6px; }
-  .resume-actions a {
-    font-family: var(--font-mono); font-size: 11px;
-    padding: 5px 10px; border-radius: 3px;
-    border: 1px solid var(--line-bright); color: var(--fg-dim);
-  }
-  .resume-actions a:hover { border-color: var(--accent); color: var(--accent); }
-
-  .resume-body { position: relative; background: #f5f2ea; min-height: 800px; }
-  .resume-body iframe { width: 100%; height: 1100px; border: 0; display: block; }
-  .resume-html {
-    display: none;
-    padding: 64px 72px;
-    color: #222;
-    background: #f5f2ea;
-    font-family: 'Inter', sans-serif;
-    font-size: 13px;
-    line-height: 1.5;
-    min-height: 1100px;
-  }
-  @media (max-width: 700px) { .resume-html { padding: 36px 28px; font-size: 12.5px; } }
-  .resume-html h1 { font-size: 24px; margin: 0 0 4px; font-weight: 700; letter-spacing: -0.01em; color: #111; }
-  .resume-html .tagline { font-size: 13px; color: #555; margin-bottom: 4px; }
-  .resume-html .contact { font-size: 11.5px; color: #666; margin-bottom: 24px; }
-  .resume-html h2 {
-    font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase;
-    color: #a43e19; font-weight: 700; margin: 24px 0 10px;
-    border-bottom: 1px solid #d1c9b8; padding-bottom: 4px;
-  }
-  .resume-html h3 { font-size: 13.5px; margin: 14px 0 2px; font-weight: 700; color: #111; }
-  .resume-html .he-when { font-size: 11.5px; color: #666; font-style: italic; margin-bottom: 6px; }
-  .resume-html p, .resume-html ul { margin: 6px 0; }
-  .resume-html ul { padding-left: 18px; }
-  .resume-html li { margin-bottom: 6px; }
-  .resume-html li b { font-weight: 700; color: #000; }
-  .resume-html .cve-chip {
-    display: inline-block; padding: 1px 6px;
-    background: #a43e19; color: #f5f2ea;
-    font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 600;
-    border-radius: 2px; margin-right: 4px;
-  }
-  [data-view="pdf"] iframe { display: block; }
-  [data-view="pdf"] .resume-html { display: none; }
-  [data-view="html"] iframe { display: none; }
-  [data-view="html"] .resume-html { display: block; }
-
-  /* -------- Blog -------- */
-  .blog { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-  .post {
-    padding: 24px 28px; background: var(--bg-sunk);
-    display: grid; grid-template-columns: 120px 1fr auto; gap: 24px;
-    align-items: center;
-    transition: background .15s;
-    color: var(--fg);
-  }
-  @media (max-width: 700px) { .post { grid-template-columns: 1fr; gap: 6px; padding: 20px; } }
-  .post:hover { background: var(--bg-elev); }
-  .post .date { font-family: var(--font-mono); font-size: 12px; color: var(--fg-faint); }
-  .post .title { font-size: 16px; font-weight: 500; letter-spacing: -0.005em; }
-  .post:hover .title { color: var(--accent); }
-  .post .read {
-    font-family: var(--font-mono); font-size: 11.5px;
-    color: var(--fg-faint); white-space: nowrap;
-  }
-
-  /* -------- Contact -------- */
-  .contact {
-    display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px;
-    align-items: start;
-  }
-  @media (max-width: 800px) { .contact { grid-template-columns: 1fr; gap: 36px; } }
-  .contact h2 { font-size: clamp(36px, 5vw, 64px); letter-spacing: -0.035em; margin: 0 0 20px; font-weight: 600; line-height: 1; }
-  .contact h2 .serif { color: var(--fg-dim); }
-  .contact p { color: var(--fg-dim); font-size: 17px; max-width: 40ch; margin: 0 0 28px; }
-
-  .sociallist { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-  .soc {
-    display: grid; grid-template-columns: 28px 1fr auto;
-    gap: 16px; padding: 16px 20px; background: var(--bg-sunk);
-    align-items: center;
-    font-family: var(--font-mono); font-size: 13px;
-    color: var(--fg);
-  }
-  .soc:hover { background: var(--bg-elev); color: var(--accent); }
-  .soc .icon { width: 18px; height: 18px; color: var(--fg-dim); }
-  .soc:hover .icon { color: var(--accent); }
-  .soc .k { color: var(--fg); }
-  .soc .v { color: var(--fg-faint); font-size: 12px; }
-
-  /* -------- Footer -------- */
-  footer {
-    border-top: 1px solid var(--line);
-    padding: 40px 0 56px;
-    font-family: var(--font-mono); font-size: 12px;
-    color: var(--fg-faint);
-  }
-  .foot-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-  footer a { color: var(--fg-dim); }
-
-  /* -------- Tweaks panel -------- */
-  .tweaks {
-    position: fixed; bottom: 20px; right: 20px;
-    background: var(--bg-elev);
-    border: 1px solid var(--line-bright);
-    border-radius: 8px;
-    padding: 16px;
-    min-width: 260px;
-    z-index: 100;
-    display: none;
-    font-family: var(--font-mono); font-size: 12px;
-    box-shadow: 0 20px 40px -10px rgba(0,0,0,.5);
-  }
-  .tweaks[data-open="true"] { display: block; }
-  .tweaks h4 {
-    margin: 0 0 14px; font-size: 11px;
-    letter-spacing: 0.15em; text-transform: uppercase;
-    color: var(--fg-faint); font-weight: 600;
-    display: flex; justify-content: space-between; align-items: center;
-  }
-  .tweaks h4 button { background: none; border: none; color: var(--fg-faint); cursor: pointer; font-family: inherit; font-size: 14px; }
-  .tweaks .tk { margin-bottom: 12px; }
-  .tweaks .tk-label { display: block; color: var(--fg-dim); margin-bottom: 6px; font-size: 11px; }
-  .tweaks .swatches { display: flex; gap: 6px; }
-  .tweaks .swatch {
-    width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--line-bright);
-    cursor: pointer; padding: 0;
-  }
-  .tweaks .swatch[data-active="true"] { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px var(--fg); }
-  .tweaks .swatch.coral  { background: oklch(0.72 0.17 28); }
-  .tweaks .swatch.cyan   { background: oklch(0.78 0.14 210); }
-  .tweaks .swatch.lime   { background: oklch(0.82 0.17 130); }
-  .tweaks .swatch.amber  { background: oklch(0.80 0.16 70); }
-  .tweaks .swatch.violet { background: oklch(0.74 0.17 295); }
-  .tweaks .swatch.bone   { background: oklch(0.96 0.005 80); }
-  .tweaks .seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
-  .tweaks .seg button {
-    background: var(--bg-sunk); border: 1px solid var(--line);
-    padding: 6px 8px; font-family: inherit; font-size: 11px;
-    color: var(--fg-dim); cursor: pointer; border-radius: 3px;
-  }
-  .tweaks .seg button[data-active="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-
-  /* reveal on scroll */
-  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .8s ease, transform .8s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-
-  ::selection { background: var(--accent); color: var(--bg); }
-
-  /* -------- Contact form -------- */
-  .cform {
-    display: grid; gap: 10px;
-    margin: 28px 0 0;
-    max-width: 44ch;
-  }
-  .cf-row {
-    display: grid; grid-template-columns: 72px 1fr;
-    gap: 12px; align-items: center;
-    border: 1px solid var(--line);
-    border-radius: 6px;
-    background: var(--bg-sunk);
-    padding: 4px 14px;
-    transition: border-color .15s;
-  }
-  .cf-row:focus-within { border-color: var(--accent); }
-  .cf-area { align-items: start; padding: 10px 14px; }
-  .cf-area .cf-lbl { padding-top: 6px; }
-  .cf-lbl {
-    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
-    color: var(--fg-faint);
-  }
-  .cform input, .cform textarea, .cform select {
-    background: transparent; border: 0;
-    color: var(--fg); font-family: var(--font-sans); font-size: 14px;
-    padding: 10px 0; width: 100%; outline: none; resize: vertical;
-  }
-  .cform select { font-family: var(--font-mono); font-size: 13px; padding: 9px 0; cursor: pointer; }
-  .cform input::placeholder, .cform textarea::placeholder { color: var(--fg-faint); }
-  .cform textarea { padding: 0; line-height: 1.55; }
-  .cf-foot {
-    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-    margin-top: 6px;
-  }
-  .cf-or { color: var(--fg-faint); font-size: 11.5px; }
-  .cf-mail { color: var(--fg-dim); font-size: 12.5px; border-bottom: 1px dashed var(--line-bright); }
-  .cf-mail:hover { color: var(--accent); border-color: var(--accent); }
-  .cf-status {
-    font-size: 12px; min-height: 1em; margin-top: 2px;
-    color: var(--fg-faint);
-  }
-  .cf-status[data-kind="ok"]  { color: var(--ok); }
-  .cf-status[data-kind="err"] { color: var(--crit); }
-  #cf-send[disabled] { opacity: .55; cursor: default; }
-
-  /* =============== MOBILE =============== */
-  @media (max-width: 760px) {
-    :root { --sec-pad: 72px; }
-    body { font-size: 15px; }
-
-    /* Nav: keep brand + CTA only, ensure no overflow */
-    .nav-inner { height: 52px; gap: 10px; font-size: 12px; }
-    .nav-brand b { font-size: 13px; }
-    .nav-brand .sep, .nav-brand span:last-child { display: none; }
-    .nav .cta { padding: 5px 10px; font-size: 12px; }
-
-    /* Banner: wrap long line */
-    .banner { font-size: 11px; }
-    .banner-inner { height: auto; padding: 10px 0; flex-wrap: wrap; gap: 8px; line-height: 1.4; }
-    .banner-inner span:nth-child(3) { flex: 1 1 100%; order: 3; }
-    .banner .arrow { margin-left: 0; order: 4; }
-
-    /* Hero */
-    .hero { padding: 48px 0 24px; }
-    .hero .kicker { font-size: 10.5px; margin-bottom: 20px; flex-wrap: wrap; }
-    .hero h1 { font-size: clamp(36px, 11vw, 52px); letter-spacing: -0.03em; max-width: none; margin-bottom: 20px; }
-    .hero .lede { font-size: 16px; margin-bottom: 24px; }
-    .cta-row { gap: 8px; margin-top: 20px; }
-    .btn { font-size: 12px; padding: 9px 13px; }
-
-    .hero-meta { padding-left: 16px; font-size: 12px; }
-    .hero-meta .row { grid-template-columns: 86px 1fr; gap: 8px; }
-
-    .terminal { margin-top: 36px !important; font-size: 11.5px; }
-    .terminal .tbody { padding: 14px 14px; line-height: 1.7; word-break: break-word; }
-    .terminal .tbar { padding: 8px 12px; font-size: 10.5px; }
-
-    /* Section head */
-    .sec-head { margin-bottom: 32px; gap: 10px; }
-    .sec-head h2 { font-size: clamp(24px, 6.4vw, 30px); }
-    .sec-head .tag { font-size: 10.5px; }
-
-    /* CVE spotlight */
-    .cve .score { padding: 28px 24px; min-width: 0; }
-    .cve .score .num { font-size: 88px; }
-    .cve .body { padding: 28px 24px; }
-    .cve h3 { font-size: 20px; }
-    .cve p { font-size: 14.5px; }
-
-    /* Experience */
-    .exp-row { padding: 18px 0; }
-    .exp-row .body h3 { font-size: 19px; }
-    .exp-row .body ul li { font-size: 14px; padding-left: 18px; }
-
-    /* Stats */
-    .stats { margin-top: 36px; }
-    .stat { padding: 20px 16px; }
-    .stat .n { font-size: 36px; margin-bottom: 6px; }
-    .stat .l { font-size: 10.5px; }
-
-    /* Repos */
-    .repo { padding: 18px; }
-    .repo .name { font-size: 12.5px; gap: 4px; flex-wrap: wrap; }
-    .repo .top { gap: 10px; }
-    .repo .stars { font-size: 11px; }
-    .repo .desc { font-size: 13.5px; min-height: 0; }
-
-    /* Resume viewer */
-    .resume-bar { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
-    .resume-bar .path { flex: 1 1 100%; order: 1; font-size: 11px; }
-    .resume-bar .tabs { order: 2; }
-    .resume-bar .tabs .resume-tab { padding: 4px 8px; font-size: 11px; }
-    .resume-bar .resume-actions { order: 3; margin-left: auto; }
-    .resume-actions a { padding: 4px 8px; font-size: 10.5px; }
-    .resume-body { min-height: 0; }
-    .resume-body iframe { height: 70vh; min-height: 520px; }
-
-    /* Blog */
-    .post { padding: 16px 18px; }
-    .post .title { font-size: 14.5px; }
-    .post .date, .post .read { font-size: 11px; }
-
-    /* Contact */
-    .contact h2 { font-size: clamp(30px, 8vw, 44px); }
-    .contact p { font-size: 15px; }
-    .soc { padding: 14px 16px; grid-template-columns: 22px 1fr auto; gap: 12px; font-size: 12px; }
-    .soc .v { font-size: 11px; }
-
-    /* Contact form — mobile */
-    .cform { max-width: none; }
-    .cf-row { grid-template-columns: 60px 1fr; padding: 2px 12px; gap: 10px; }
-    .cf-lbl { font-size: 10px; }
-    .cform input, .cform textarea, .cform select { font-size: 13.5px; padding: 9px 0; }
-    .cf-foot { gap: 10px; }
-    .cf-or { display: none; }
-
-    /* Footer */
-    footer { padding: 28px 0 40px; font-size: 11px; }
-    .foot-inner { gap: 10px; }
-
-    /* Tweaks panel — full-width sheet at bottom */
-    .tweaks {
-      left: 12px; right: 12px; bottom: 12px;
-      min-width: 0; max-width: none;
-    }
-  }
-
-  /* Extra-small phones */
-  @media (max-width: 420px) {
-    :root { --gutter: 16px; }
-    .hero h1 { font-size: 34px; }
-    .cve .score .num { font-size: 72px; }
-    .stats { grid-template-columns: 1fr 1fr; }
-    .stat .n { font-size: 32px; }
-    .nav-brand span:first-of-type + b { font-size: 12px; }
-    .nav .cta { padding: 5px 9px; }
-  }
+:root{color-scheme:dark;--bg:#08030a;--ink:#f8f0f4;--body:#cdc0ca;--dim:#a48f9e;--line:#2a1728;--hot:#ff8f66;--pad:clamp(20px,5.5vw,96px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--body);font:400 16px/1.6 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2{font-family:Newsreader,Georgia,serif;font-weight:400;color:var(--ink);line-height:1.08}
+a{color:var(--ink);text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#74526a}a:hover{text-decoration-color:var(--hot)}:focus-visible{outline:2px solid var(--hot);outline-offset:4px;border-radius:2px}
+header{position:relative;height:100svh;min-height:560px;background:linear-gradient(#150414,#2c0c2c 60%,#08030a);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 100%}
+nav{position:absolute;z-index:1;top:0;left:0;right:0;display:flex;gap:26px;padding:24px var(--pad);font-size:15px}nav a{text-decoration:none;padding:4px 0}nav a:hover{text-decoration:underline}
+#pause{margin-left:auto;padding:4px 0;border:0;background:none;color:#dccbd6;font:inherit;cursor:pointer}#pause:hover{color:#fff}
+.hi{position:absolute;left:var(--pad);bottom:clamp(40px,9svh,92px);max-width:440px;color:#ecdfe7}
+.hi h1{font-size:clamp(40px,4.6vw,68px);letter-spacing:-.015em;white-space:nowrap}.hi p{margin-top:14px;font-size:17px;line-height:1.5}.go{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px}
+main{max-width:1000px;margin:0 auto;padding:0 var(--pad)}section{padding-top:clamp(72px,11vh,120px);scroll-margin-top:0}h2{font-size:32px;margin-bottom:22px}
+.rows a{display:grid;grid-template-columns:104px 1fr auto;gap:24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none}.rows li:last-child a{border-bottom:1px solid var(--line)}
+.rows b{font-weight:500;font-size:18px;line-height:1.4;color:var(--ink);text-decoration:underline transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .15s}.rows a:hover b{text-decoration-color:var(--hot)}
+.d{display:block;margin-top:4px;max-width:58ch}.when{color:var(--dim);font-size:15px;line-height:1.7}.sc{color:var(--ink);font-size:18px;text-align:right}.sc small{display:block;color:var(--dim);font-size:13px}
+.posts a{padding:15px 0;grid-template-columns:104px 1fr}.txt{max-width:62ch}.txt p+p{margin-top:14px}.more{margin-top:18px}
+.links{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}.links a{padding:3px 0;display:inline-block}footer{height:clamp(72px,12vh,130px)}
+@media(max-width:700px),(max-width:1000px) and (orientation:portrait){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:58svh;object-position:70% 100%}nav{gap:20px;padding-top:16px}.hi{position:static;max-width:none;padding:14px var(--pad) 0}.rows a{grid-template-columns:1fr auto;gap:4px 16px}.d{max-width:none}.rows .when{grid-column:1/-1}.posts a{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<!-- Nav -->
-<nav class="nav">
-  <div class="shell nav-inner">
-    <a class="nav-brand" href="#top">
-      <span class="dot"></span>
-      <b>shreyas chavhan</b>
-      <span class="sep">/</span>
-      <span style="color:var(--fg-faint)">security researcher</span>
-    </a>
-    <span class="nav-spacer"></span>
-    <a class="link hide-sm" href="#cve">cve</a>
-    <a class="link hide-sm" href="#experience">work</a>
-    <a class="link hide-sm" href="#repos">repos</a>
-    <a class="link hide-sm" href="#resume">résumé</a>
-    <a class="link hide-sm" href="#writing">writing</a>
-    <a class="cta" id="navMail" href="#">contact →</a>
-  </div>
-</nav>
-
-<!-- CVE banner -->
-<div class="banner" id="cveBanner">
-  <div class="shell banner-inner">
-    <span class="blink"></span>
-    <span class="tag">CRITICAL · 9.8</span>
-    <span>CVE-2026-5189 — Pre-auth RCE in Sonatype Nexus Repository Manager</span>
-    <a class="arrow" href="#cve">all 4 cves →</a>
-  </div>
-</div>
-
-<!-- Hero -->
-<header class="hero" id="top">
-  <div class="shell">
-    <div class="kicker mono"><span class="bar"></span> offensive security · ai/llm red team · remote, india</div>
-
-    <div class="hero-grid">
-      <div>
-        <h1>
-          I break <span class="it">production</span> systems before attackers do.
-        </h1>
-        <p class="lede">
-          Security researcher. I found <em>four CVEs</em> in Sonatype Nexus, including a critical pre-auth RCE, and spend my weeks finding <em>criticals</em> on hardened, well-tested targets: cross-tenant takeovers, blind SQLi, full-read SSRF, multi-turn prompt-injection chains.
-        </p>
-        <div class="cta-row">
-          <a class="btn primary" href="#resume">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            view résumé
-          </a>
-          <a class="btn" href="https://github.com/shreyaschavhan" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.2-.7 0-.7 0-.7 1.3 0 2 1.3 2 1.3 1.1 2 3 1.4 3.7 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.3-.2-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .1 3.3.8.9 1.3 2 1.3 3.3 0 4.7-2.9 5.7-5.5 6 .4.4.8 1.2.8 2.4v3.6c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-            github
-          </a>
-          <a class="btn" href="https://x.com/shreyas_chavhan" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.3 7.2L22 22h-6.3l-4.9-6.4L5.1 22H2.3l6.7-7.7L2 2h6.4l4.4 5.8zm-2.2 18h1.7L7.1 4H5.3z"/></svg>
-            twitter
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-meta mono">
-        <div class="row"><span class="k">location</span><span class="v">Remote · India <span class="ok">●</span></span></div>
-        <div class="row"><span class="k">role</span><span class="v">Security Engineer @ AppSecure</span></div>
-        <div class="row"><span class="k">focus</span><span class="v">web · android · ai/llm · red team</span></div>
-        <div class="row"><span class="k">cves</span><span class="v"><span class="critical">4 · 1 critical (9.8)</span> · 3 high</span></div>
-        <div class="row"><span class="k">reports</span><span class="v">115+ valid · 13 critical · 27 high</span></div>
-        <div class="row"><span class="k">status</span><span class="v"><span class="ok">●</span> open to global roles</span></div>
-      </div>
-    </div>
-
-    <!-- terminal -->
-    <div class="terminal reveal" style="margin-top: 56px">
-      <div class="tbar">
-        <span class="d r"></span><span class="d y"></span><span class="d g"></span>
-        <span class="t">shreyas@kali — ~/targets</span>
-      </div>
-      <div class="tbody">
-        <div><span class="prompt">shreyas@kali</span>:<span class="val">~</span>$ whoami --verbose</div>
-        <div style="padding-left:14px">Offensive security researcher · AI/LLM red-teamer</div>
-        <div style="padding-left:14px">B.E. Computer Engineering, IIIT Pune · CGPA 8.82</div>
-        <div>&nbsp;</div>
-        <div><span class="prompt">shreyas@kali</span>:<span class="val">~</span>$ ./recon.sh <span class="flag">--target</span> <span class="val">"production llm agent"</span></div>
-        <div style="padding-left:14px" class="com">[+] multi-turn prompt-injection chains</div>
-        <div style="padding-left:14px" class="com">[+] invisible prompt injection via zero-width chars</div>
-        <div style="padding-left:14px" class="com">[+] full-read SSRF via LLM web-scrape tooling</div>
-        <div style="padding-left:14px" class="com">[+] guardrail bypass across 4 production chatbots</div>
-        <div>&nbsp;</div>
-        <div><span class="prompt">shreyas@kali</span>:<span class="val">~</span>$ cat /etc/latest<span class="cursor"></span></div>
-      </div>
-    </div>
-  </div>
+<header>
+<canvas id="sky" width="1920" height="1200" role="img" aria-label="Night forest. A long-haired swordsman in a dark red haori swings a crimson blade, and its slash opens into a red aurora scattering ones and zeros."></canvas>
+<nav aria-label="Main"><a href="#cves">CVEs</a><a href="#writing">Writing</a><a href="#work">Work</a><a href="#contact">Contact</a><button id="pause" type="button" hidden>Pause sky</button></nav>
+<div class="hi"><h1>Shreyas Chavhan</h1><p>Security engineer at AppSecure and vulnerability researcher. Four CVEs in Sonatype Nexus in 2026.</p><div class="go"><a href="assets/Shreyas-Chavhan-Resume-2026.pdf" target="_blank" rel="noopener">Résumé</a><a class="mail" href="#contact">Email me</a><span>Open to global roles</span></div></div>
 </header>
-
-<!-- CVE Spotlight -->
-<section id="cve">
-  <div class="shell">
-    <div class="sec-head">
-      <h2>Four CVEs, one <span class="serif">critical</span>.</h2>
-      <div class="tag">§01 · <b>cve disclosures</b></div>
-    </div>
-
-    <div class="cve reveal">
-      <div class="score">
-        <div class="num">9.8</div>
-        <div class="lbl">CVSS 3.1 · Critical</div>
-        <div class="sub">network / no auth / no UI</div>
-      </div>
-      <div class="body">
-        <div class="cid mono"><a href="https://www.cve.org/CVERecord?id=CVE-2026-5189" target="_blank" rel="noopener">CVE-2026-5189</a> · Sonatype Nexus Repository Manager</div>
-        <h3>Pre-authenticated Remote Code Execution in a globally-deployed artifact repository.</h3>
-        <p>
-          A hardcoded credential in the internal database component gave an unauthenticated attacker read/write access to the database, and from there OS commands as the Nexus process user. It affects 3.0.0 through 3.70.5 when the non-default OrientDB binary listener is enabled.
-        </p>
-        <div class="tags mono">
-          <span class="pill">source review</span>
-          <span class="pill">hardcoded credential</span>
-          <span class="pill">cwe-798</span>
-          <span class="pill">pre-auth</span>
-          <span class="pill">supply chain</span>
-          <span class="pill">ci/cd</span>
-        </div>
-      </div>
-    </div>
-    <ul class="cve-more reveal">
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-136954" target="_blank" rel="noopener">
-        <span class="n">8.7</span>
-        <span class="t"><b>RCE via license upload</b><span>Crafted license files ran OS commands before validation: an incomplete fix for CVE-2026-10748. Needs the license-creation privilege.</span></span>
-        <span class="i mono">CVE-2026-136954 ↗</span>
-      </a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-17603" target="_blank" rel="noopener">
-        <span class="n">8.7</span>
-        <span class="t"><b>RCE via DataStore configuration API</b><span>Setting HikariCP’s connectionInitSql ran arbitrary SQL, reaching code execution on the default H2 database. Needs the datastore-update permission.</span></span>
-        <span class="i mono">CVE-2026-17603 ↗</span>
-      </a></li>
-      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-113370" target="_blank" rel="noopener">
-        <span class="n">7.7</span>
-        <span class="t"><b>SQL injection in a reindex task</b><span>A crafted filter in “Reindex Search Tables By Pattern” ran as SQL. Needs the task-creation privilege and a non-default setting.</span></span>
-        <span class="i mono">CVE-2026-113370 ↗</span>
-      </a></li>
-    </ul>
-    <p class="cve-note mono">Sonatype Nexus Repository 3 · scores below the lead are the vendor’s CVSS 4.0</p>
-  </div>
-</section>
-
-<!-- Experience -->
-<section id="experience">
-  <div class="shell">
-    <div class="sec-head">
-      <h2>Selected <span class="serif">engagements</span>.</h2>
-      <div class="tag">§02 · <b>experience</b></div>
-    </div>
-
-    <div class="exp">
-      <div class="exp-row reveal">
-        <div class="meta">
-          <div class="role mono">security engineer</div>
-          <div class="when mono">Oct 2025 — present</div>
-        </div>
-        <div class="body">
-          <h3>AppSecure Security</h3>
-          <div class="co mono">remote · enterprise offensive security</div>
-          <ul>
-          
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-row reveal">
-        <div class="meta">
-          <div class="role mono">independent researcher</div>
-          <div class="when mono">Aug 2023 — Sep 2025<br/><span style="color:var(--fg-faint)">(part-time: Mar 2026 —)</span></div>
-        </div>
-        <div class="body">
-          <h3>Offensive Security Research</h3>
-          <div class="co mono">independent · bug bounty · private programs</div>
-          <ul>
-            <li><b>Four CVEs in Sonatype Nexus Repository</b>: CVE-2026-5189 (pre-auth RCE, 9.8), CVE-2026-136954, CVE-2026-17603 and CVE-2026-113370.</li>
-            <li><b>8 high-severity findings</b> (4 Critical, 4 High) across private programs in the past 90 days — 4 RCEs + full-read SSRF. Avg impact score <b>33.33 on HackerOne</b>.</li>
-            <li><b>108+ vulnerability reports</b> across 40+ enterprise apps — Microsoft, Stripe, Quora. <b>41%</b> of validated findings rated High/Critical.</li>
-            <li>Averted a platform-wide incident on <b>Quora</b> (400M+ MAU). Earned a <b>critical patch from Microsoft</b> by weaponizing an RCE despite scope limits.</li>
-            <li>Featured on <b>Critical Thinking</b> (Justin Gardner &amp; Joel Margolis) and <b>Bug Bounty Reports Explained</b> (gregxsunday).</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- Stats strip -->
-    <div class="stats reveal">
-      <div class="stat"><div class="n">9.8<sup>★</sup></div><div class="l">top cve · of 4</div></div>
-      <div class="stat"><div class="n">115<sup>+</sup></div><div class="l">valid findings</div></div>
-      <div class="stat"><div class="n">41<sup>%</sup></div><div class="l">high / critical rate</div></div>
-      <div class="stat"><div class="n">400<sup>M</sup></div><div class="l">users protected</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- Repos -->
-<section id="repos">
-  <div class="shell">
-    <div class="sec-head">
-      <h2>Open-source &amp; <span class="serif">notes</span>.</h2>
-      <div class="tag">§03 · <b>github.com/shreyaschavhan</b></div>
-    </div>
-
-    <div class="repos" id="reposGrid">
-      <!-- filled by JS -->
-    </div>
-
-    <div style="margin-top:24px; text-align:right">
-      <a class="mono" style="font-size:12.5px" href="https://github.com/shreyaschavhan?tab=repositories" target="_blank" rel="noopener">
-        all repositories on github →
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Resume viewer -->
-<section id="resume">
-  <div class="shell">
-    <div class="sec-head">
-      <h2>The <span class="serif">résumé</span>, rendered in-browser.</h2>
-      <div class="tag">§04 · <b>recruiters</b> — no download required</div>
-    </div>
-
-    <div class="resume-wrap reveal" data-view="html" id="resumeWrap">
-      <div class="resume-bar">
-        <span class="path">~/shreyas-chavhan-resume-2026.pdf</span>
-        <div class="tabs">
-          <button class="resume-tab" data-view-btn="html" data-active="true">html view</button>
-          <button class="resume-tab" data-view-btn="pdf">pdf view</button>
-        </div>
-        <div class="resume-actions">
-          <a href="assets/Shreyas-Chavhan-Resume-2026.pdf" download>↓ download</a>
-          <a href="assets/Shreyas-Chavhan-Resume-2026.pdf" target="_blank" rel="noopener">↗ open</a>
-        </div>
-      </div>
-      <div class="resume-body">
-        <iframe src="assets/Shreyas-Chavhan-Resume-2026.pdf#view=FitH&toolbar=0" title="Shreyas Chavhan Resume"></iframe>
-        <div class="resume-html">
-          <h1>Shreyas Chavhan</h1>
-          <div class="tagline">Offensive Security &amp; AI/LLM Security Researcher</div>
-          <div class="contact"><span id="resumeMail">—</span> · LinkedIn · Remote (India) — Open to Global Roles</div>
-
-          <h2>Professional Summary</h2>
-          <p>
-            Offensive security researcher. Credited with four CVEs in Sonatype Nexus Repository Manager, including <span class="cve-chip">CVE-2026-5189</span> <b>CVSS 9.8 Critical</b>, a pre-authenticated Remote Code Execution. Nexus is a widely-used artifact repository across global Java and CI/CD pipelines. Specializes in AI/LLM agent security — prompt injection, guardrail bypass, and privilege escalation in production LLM systems.
-          </p>
-
-          <h2>Professional Experience</h2>
-          <h3>AppSecure Security — Security Engineer, Remote</h3>
-          <div class="he-when">Oct 2025 – Present</div>
-          <ul>
-            <li>Solo-owned <b>20+ offensive security engagements across ~17 enterprise clients</b> (web, android, red team, purple team) — delivering <b>13 Critical</b> and <b>27 High</b> severity findings (115+ total), incl. multiple <b>CVSS 10.0 attack chains</b>.</li>
-            <li>Led end-to-end AI/LLM security assessments for production LLM agent platforms: (i) multi-turn prompt-injection chains (ii) multi-step guardrail bypasses (iii) invisible prompt injections (iv) full-read SSRF via LLM web-scrape tooling.</li>
-            <li>Found criticals on hardened targets — cross-tenant admin ATO on a Fortune 500 CIAM platform; 5 blind SQLi (time + boolean, WAF-bypassing) across an Indian NBFC fintech; ATO chains via stored XSS on a major SE-Asian marketplace; mass PII enumeration on a publicly-traded insurance aggregator.</li>
-            <li>Engineered AppSecure's internal <b>"Write with AI"</b> report generator — designed prompt architecture, iterated system prompts to balance cost and accuracy. Reduced per-report writing time from ~90 min to 5–10 min (<b>≈9× speedup</b>), adopted company-wide.</li>
-          </ul>
-
-          <h3>Independent Security Research — Offensive Security Researcher</h3>
-          <div class="he-when">Full-time: Aug 2023 – Sep 2025 · Part-time (alongside AppSecure): Mar 2026 – Present</div>
-          <ul>
-            <li><span class="cve-chip">CVE-2026-5189</span><b>(9.8 Critical)</b> — pre-authenticated RCE in Sonatype Nexus Repository Manager.</li>
-            <li><span class="cve-chip">CVE-2026-136954</span><b>(8.7 High)</b> — RCE via license upload in Nexus Repository 3.</li>
-            <li><span class="cve-chip">CVE-2026-17603</span><b>(8.7 High)</b> — RCE via the DataStore configuration API in Nexus Repository 3.</li>
-            <li><span class="cve-chip">CVE-2026-113370</span><b>(7.7 High)</b> — SQL injection in a Nexus Repository 3 reindex task.</li>
-            <li>8 high-severity findings (4 Critical, 4 High) across private programs in the past 90 days, incl. 4 RCEs and a full-read SSRF — avg impact <b>33.33 on HackerOne</b>.</li>
-            <li>Submitted <b>108+ vulnerability reports</b> (Aug 2023 – Sep 2025) across 40+ enterprise apps, working with Fortune 500 programs incl. Microsoft, Stripe, and Quora. <b>41%</b> of validated findings High or Critical.</li>
-            <li>Averted a platform-wide incident on <b>Quora</b> (400M+ MAU). Earned a critical patch from <b>Microsoft</b> by weaponizing an RCE despite scope limits.</li>
-            <li>Featured on <b>Critical Thinking Bug Bounty Podcast</b> (Justin Gardner &amp; Joel Margolis) and <b>Bug Bounty Reports Explained</b> (gregxsunday).</li>
-          </ul>
-
-          <h2>Technical Skills</h2>
-          <p><b>Offensive Security &amp; Pentesting</b> — Web App · Android App · API Security · Source Code Review · Red Team · Purple Team · OWASP Top 10 · OWASP ASVS</p>
-          <p><b>AI / LLM Security</b> — Prompt Injection · Guardrail Bypass · LLM Security · Agent Security · System-Prompt Extraction · AI Red Teaming · OWASP Top 10 LLM</p>
-          <p><b>Vulnerability Classes</b> — RCE · SSRF · SSTI · IDOR · SQLi (Blind / Time / Boolean) · Stored, Reflected &amp; DOM XSS · CSRF · XXE · Unsafe Deserialization · Hard-coded Creds · JWT · OAuth 2.0 Flaws · Cross-Tenant Access Control · Web Cache Deception / Poisoning · GraphQL · CORS · Path Traversal · WAF Bypass</p>
-          <p><b>Tools</b> — Burp Suite Pro · OWASP ZAP · SQLMap · SSTIMap · ffuf · katana · httpx · nmap · Frida · MobSF · JADX · adb · custom Python/Bash tooling</p>
-
-          <h2>Education</h2>
-          <h3>International Institute of Information Technology, Pune</h3>
-          <div class="he-when">Aug 2019 – Jun 2023 · B.E. Computer Engineering · CGPA 8.82 / 10</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Writing -->
-<section id="writing">
-  <div class="shell">
-    <div class="sec-head">
-      <h2>Writing &amp; <span class="serif">signal</span>.</h2>
-      <div class="tag">§05 · <b>blog</b> — field notes</div>
-    </div>
-    <div class="blog reveal" id="blogList">
-      <!-- filled by JS -->
-    </div>
-    <div style="margin-top:20px; text-align:right">
-      <a class="mono" style="font-size:12.5px" href="./blog/">
-        all posts →
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Contact -->
-<section id="contact">
-  <div class="shell contact">
-    <div>
-      <h2>Have a <span class="serif">target</span> that hasn't broken yet?</h2>
-      <p>I take on a limited number of offensive engagements outside AppSecure. If you're running a product with real users and care about the hard bugs — send a note.</p>
-
-      <form class="cform" id="cform" autocomplete="off" novalidate>
-        <input type="hidden" name="access_key" value="be2dd574-01dc-4261-b6ca-0f8d1e3acb3b" />
-        <input type="hidden" name="subject" value="New inquiry from shreyaschavhan.github.io" />
-        <input type="hidden" name="from_name" value="shreyaschavhan.github.io" />
-        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
-
-        <label class="cf-row">
-          <span class="cf-lbl mono">name</span>
-          <input type="text" name="name" required placeholder="your name" />
-        </label>
-        <label class="cf-row">
-          <span class="cf-lbl mono">email</span>
-          <input type="email" name="email" required placeholder="you@company.com" />
-        </label>
-        <label class="cf-row">
-          <span class="cf-lbl mono">scope</span>
-          <select name="scope">
-            <option>engagement inquiry</option>
-            <option>cve / disclosure</option>
-            <option>recruiter</option>
-            <option>podcast / press</option>
-            <option>other</option>
-          </select>
-        </label>
-        <label class="cf-row cf-area">
-          <span class="cf-lbl mono">message</span>
-          <textarea name="message" required rows="5" placeholder="short brief — target type, scope, timeline, or just say hi."></textarea>
-        </label>
-
-        <div class="cf-foot">
-          <button type="submit" class="btn primary" id="cf-send">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            <span id="cf-btn-txt">send message</span>
-          </button>
-          <span class="cf-or mono">or email directly —</span>
-          <a class="cf-mail mono" href="#" id="directMail"></a>
-        </div>
-        <div class="cf-status mono" id="cf-status" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-    <div class="sociallist">
-      <a class="soc" href="https://github.com/shreyaschavhan" target="_blank" rel="noopener">
-        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.2-.7 0-.7 0-.7 1.3 0 2 1.3 2 1.3 1.1 2 3 1.4 3.7 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.3-.2-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .1 3.3.8.9 1.3 2 1.3 3.3 0 4.7-2.9 5.7-5.5 6 .4.4.8 1.2.8 2.4v3.6c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
-        <div><div class="k">github</div><div class="v">@shreyaschavhan · 427 followers</div></div>
-        <div style="color:var(--fg-faint)">→</div>
-      </a>
-      <a class="soc" href="https://x.com/shreyas_chavhan" target="_blank" rel="noopener">
-        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.3 7.2L22 22h-6.3l-4.9-6.4L5.1 22H2.3l6.7-7.7L2 2h6.4l4.4 5.8zm-2.2 18h1.7L7.1 4H5.3z"/></svg>
-        <div><div class="k">twitter / x</div><div class="v">@shreyas_chavhan</div></div>
-        <div style="color:var(--fg-faint)">→</div>
-      </a>
-      <a class="soc" href="https://www.linkedin.com/in/shreyaschavhan" target="_blank" rel="noopener">
-        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3zM6.5 7.7A1.7 1.7 0 1 1 8.2 6a1.7 1.7 0 0 1-1.7 1.7zM19 19h-3v-5c0-1.2-.5-2-1.6-2s-1.4.8-1.4 2v5h-3V9h3v1.3a3.3 3.3 0 0 1 3-1.6c2.2 0 3 1.4 3 4.3z"/></svg>
-        <div><div class="k">linkedin</div><div class="v">in/shreyaschavhan</div></div>
-        <div style="color:var(--fg-faint)">→</div>
-      </a>
-      <a class="soc" href="./blog/">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-        <div><div class="k">blog</div><div class="v">field notes · security &amp; research</div></div>
-        <div style="color:var(--fg-faint)">→</div>
-      </a>
-      <a class="soc" id="socMail" href="#">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        <div><div class="k">email</div><div class="v" id="socMailV">—</div></div>
-        <div style="color:var(--fg-faint)">→</div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="shell foot-inner">
-    <div>© <span id="yr"></span> Shreyas Chavhan · built &amp; shipped on github pages</div>
-    <div>
-      <span style="color:var(--fg-faint)">~/</span> last deploy: <span id="deploy">just now</span> ·
-      <a href="https://github.com/shreyaschavhan/shreyaschavhan.github.io" target="_blank" rel="noopener">view source</a>
-    </div>
-  </div>
-</footer>
-
-<!-- Tweaks panel -->
-<div class="tweaks" id="tweaks">
-  <h4>tweaks <button id="tweakClose">×</button></h4>
-  <div class="tk">
-    <span class="tk-label">accent</span>
-    <div class="swatches" id="accentSwatches">
-      <button class="swatch coral"  data-accent="coral"  title="coral"></button>
-      <button class="swatch cyan"   data-accent="cyan"   title="cyan"></button>
-      <button class="swatch lime"   data-accent="lime"   title="lime"></button>
-      <button class="swatch amber"  data-accent="amber"  title="amber"></button>
-      <button class="swatch violet" data-accent="violet" title="violet"></button>
-      <button class="swatch bone"   data-accent="bone"   title="bone"></button>
-    </div>
-  </div>
-  <div class="tk">
-    <span class="tk-label">density</span>
-    <div class="seg" id="densitySeg">
-      <button data-density="dense">dense</button>
-      <button data-density="comfortable">comfort</button>
-      <button data-density="roomy">roomy</button>
-    </div>
-  </div>
-  <div class="tk">
-    <span class="tk-label">cve banner</span>
-    <div class="seg" id="bannerSeg" style="grid-template-columns: 1fr 1fr">
-      <button data-banner="true">on</button>
-      <button data-banner="false">off</button>
-    </div>
-  </div>
-</div>
-
+<main>
+<section id="cves"><h2>Four CVEs in Sonatype Nexus</h2><ul class="rows">
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-136954" target="_blank" rel="noopener"><span class="when">Dec 2026</span><span><b>Remote code execution through license upload</b><span class="d">A way around Sonatype’s fix for CVE-2026-10748, found by Rahul Maini and Hacktron AI. Needs license-creation privilege.</span></span><span class="sc">8.7<small>CVSS 4.0</small></span></a></li>
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-113370" target="_blank" rel="noopener"><span class="when">Nov 2026</span><span><b>SQL injection in a reindex task</b><span class="d">A search filter went straight into the query. Needs task-creation privilege and a non-default setting.</span></span><span class="sc">7.7<small>CVSS 4.0</small></span></a></li>
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-17603" target="_blank" rel="noopener"><span class="when">Aug 2026</span><span><b>Remote code execution through the DataStore API</b><span class="d">An unrestricted connection-pool setting runs SQL, which reaches code execution on the default database. Needs datastore-update permission.</span></span><span class="sc">8.7<small>CVSS 4.0</small></span></a></li>
+<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-5189" target="_blank" rel="noopener"><span class="when">Apr 2026</span><span><b>Hardcoded credential in the internal database</b><span class="d">No login needed, but only where the OrientDB listener has been switched on.</span></span><span class="sc">9.8<small>CVSS 3.1</small></span></a></li>
+</ul></section>
+<section id="writing"><h2>Writing</h2><ul class="rows posts">
+<li><a href="./blog/bit-shifting-blind-sqli/"><span class="when">Jul 2025</span><span><b>Bit shifting and bit masking for blind SQL extraction</b></span></a></li>
+<li><a href="./blog/top-hacker-interviews/"><span class="when">Jul 2025</span><span><b>What I learnt from 170+ hours of top hacker interviews</b></span></a></li>
+<li><a href="./blog/a-bug-in-100-hours/"><span class="when">Dec 2024</span><span><b>Is it realistic to expect a bug in 100 hours?</b></span></a></li>
+<li><a href="./blog/4m-methodology/"><span class="when">Nov 2024</span><span><b>The 4M methodology for choosing bug bounty programs</b></span></a></li>
+</ul><p class="more"><a href="./blog/">All posts</a></p></section>
+<section id="work" class="txt"><h2>Work</h2><p>At AppSecure I test web apps, Android apps and production LLM agents. I also built the report writer the company uses.</p><p>This is my fourth year in bug bounties. Before Nexus: 108+ reports across 40+ apps, including Microsoft, Stripe and Quora.</p></section>
+<section id="contact"><h2>Contact</h2><p>I work remotely from India and I’m open to global roles.</p><ul class="links"><li><a class="mail" href="https://www.linkedin.com/in/shreyaschavhan">Email</a></li><li><a href="https://github.com/shreyaschavhan" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://x.com/shreyas_chavhan" target="_blank" rel="noopener">X</a></li><li><a href="https://www.linkedin.com/in/shreyaschavhan" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://hackerone.com/shreyaschavhan" target="_blank" rel="noopener">HackerOne</a></li></ul></section>
+</main><footer></footer>
 <script>
-  // year
-  document.getElementById('yr').textContent = new Date().getFullYear();
+// Assembled at runtime so scrapers and CDNs don't see the address
+const addr=['chavhan','shreyas'].join('')+String.fromCharCode(64)+['gmail','com'].join('.');document.querySelectorAll('.mail').forEach(a=>a.href='mailto:'+addr);
+</script>
+<script>
+{const H=800,W=Math.max(1280,Math.min(2100,Math.round(H*innerWidth/innerHeight))),DX=(W-1280)*.6;let sd=1;const R=()=>(sd=sd*16807%2147483647)/2147483647,rr=(a,b)=>a+R()*(b-a);
+const noise=()=>{const v=Array.from({length:600},R);return x=>{const i=Math.floor(x),f=x-i,u=f*f*(3-2*f);return v[(i%600+600)%600]*(1-u)+v[((i+1)%600+600)%600]*u}};
+const lg=(c,y0,y1,s)=>{const g=c.createLinearGradient(0,y0,0,y1);s.forEach(([p,k])=>g.addColorStop(p,k));return g};
+const sky=(c,s)=>{c.fillStyle=lg(c,0,H,s);c.fillRect(0,0,W,H)};
+const glow=(c,x,y,r,k,a=1)=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${k},${a})`);g.addColorStop(.4,`rgba(${k},${a*.35})`);g.addColorStop(1,`rgba(${k},0)`);c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)};
+function stars(c,n,yM,k='255,255,255'){for(let i=0;i<n;i++){const y=Math.pow(R(),1.3)*yM,r=Math.pow(R(),4)*1.5+.35;c.fillStyle=`rgba(${k},${(.25+R()*.75)*(1-y/yM*.7)})`;c.beginPath();c.arc(R()*W,y,r,0,7);c.fill()}}
+function ridge(c,base,amp,fr,top,bot,sharp=1){const n=noise(),o=rr(0,90),pt=[];for(let x=0;x<=W;x+=3){let v=0,a=1,f=fr;for(let k=0;k<6;k++){let q=n(x/W*f+o+k*37);if(sharp)q=1-Math.abs(2*q-1);v+=q*a;a*=.48;f*=2.1}pt.push([x,base-amp*(v/1.9-.5)])}c.beginPath();c.moveTo(0,H);pt.forEach(p=>c.lineTo(...p));c.lineTo(W,H);c.closePath();const m=Math.min(...pt.map(p=>p[1]));c.fillStyle=lg(c,m,Math.min(H,m+amp*1.7+60),[[0,top],[1,bot]]);c.fill();return x=>pt[Math.max(0,Math.min(pt.length-1,Math.round(x/3)))][1]}
+function mist(c,y,h,k,a){for(let i=0;i<9;i++){const x=rr(-100,W+100),w=rr(260,560);c.save();c.translate(x,y+rr(-h,h)*.4);c.scale(1,h/w);glow(c,0,0,w,k,a*rr(.5,1));c.restore()}}
+function pine(c,x,y,h,k){c.fillStyle=k;c.fillRect(x-h*.012,y-h*.2,h*.024,h*.22);c.beginPath();c.moveTo(x,y-h);const n=13;for(let i=1;i<=n;i++){const t=i/n;c.lineTo(x+h*.2*t*rr(.75,1.1),y-h+h*.9*t+h*.012);c.lineTo(x+h*.1*t,y-h+h*.9*t-h*.01)}for(let i=n;i>0;i--){const t=i/n;c.lineTo(x-h*.1*t,y-h+h*.9*t-h*.01);c.lineTo(x-h*.2*t*rr(.75,1.1),y-h+h*.9*t+h*.012)}c.fill()}
+function grass(c,g,n,h,k,wind=.6){c.strokeStyle=k;for(let i=0;i<n;i++){const x=R()*W,y=g(x)+rr(0,14),q=h*rr(.35,1.1);c.lineWidth=rr(.6,1.8);c.beginPath();c.moveTo(x,y+4);c.quadraticCurveTo(x+q*.1,y-q*.6,x+q*wind*rr(.5,1.2),y-q);c.stroke()}}
+// swordsman facing right, 1000 units tall, feet at 0,0. Original drawing.
+const POSE={low:{w:[218,-560],b:48,len:470}};
+function heroTip(p){const q=POSE[p],a=q.b*Math.PI/180;return[q.w[0]+Math.cos(a)*(q.len+92),q.w[1]+Math.sin(a)*(q.len+92)]}
+function hero(p,px){let hs=77;const r=(a,b)=>{hs=hs*16807%2147483647;return a+hs/2147483647*(b-a)};
+const OX=640,OY=1420,Z=px/1000,mk=()=>{const q=document.createElement('canvas');q.width=1580*Z;q.height=1460*Z;const g=q.getContext('2d');g.scale(Z,Z);g.translate(OX,OY);return[q,g]};
+const[cv,c]=mk(),F=(d,k)=>{c.fillStyle=k;c.fill(new Path2D(d))},L=(d,k,w)=>{c.strokeStyle=k;c.lineWidth=w;c.lineCap='round';c.stroke(new Path2D(d))},G=(x0,y0,x1,y1,s)=>{const g=c.createLinearGradient(x0,y0,x1,y1);s.forEach(([a,b])=>g.addColorStop(a,b));return g};
+const lock=(P,w,amp,ph,k0,k1)=>{const n=34,A=[],B=[];for(let i=0;i<=n;i++){const t=i/n,u=1-t,e=j=>u*u*u*P[0][j]+3*u*u*t*P[1][j]+3*u*t*t*P[2][j]+t*t*t*P[3][j],d=j=>3*u*u*(P[1][j]-P[0][j])+6*u*t*(P[2][j]-P[1][j])+3*t*t*(P[3][j]-P[2][j]),l=Math.hypot(d(0),d(1))||1,nx=-d(1)/l,ny=d(0)/l,o=Math.sin(t*8.5+ph)*amp*t,z=w*Math.pow(Math.sin(Math.PI*Math.min(1,t*.86+.14)),.8)*.5;const x=e(0)+nx*o,y=e(1)+ny*o;A.push([x+nx*z,y+ny*z]);B.unshift([x-nx*z,y-ny*z])}c.beginPath();[...A,...B].forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.closePath();c.fillStyle=G(P[0][0],P[0][1],P[3][0],P[3][1],[[0,k0],[.5,k0],[1,k1]]);c.fill()};
+const T=[-48,-962];
+// ponytail, back to front
+for(let i=0;i<54;i++){const f=r(0,1),far=i<26;lock([[T[0]+r(-6,14),T[1]+r(-12,22)],[T[0]-r(90,190),T[1]-r(-10,95)+f*70],[T[0]-r(130,250)-(1-f)*110,T[1]+r(60,190)+f*130],[T[0]-r(110,250)-(1-f)*230,T[1]+r(150,300)+f*330]],r(16,38),r(10,30),r(0,6),far?'#0a0709':'#120c0f',far?'#3c1a18':'#74322a')}
+// scabbard
+L('M10-548Q-150-505-318-398','#0b0708',19);L('M10-552Q-150-510-314-404','#4a1c1e',4);
+// feet, hakama
+c.save();
+F('M-222-26L-100-26L-92-4L-226-4ZM112-26L222-28L262-8L262-3L112-3Z','#0a0809');
+F('M-70-560C-104-420-186-210-246-36C-200-20-140-18-88-26C-60-150-14-262 16-318C46-230 78-120 98-26C150-16 214-20 262-40C222-220 132-420 80-560Z',G(0,-560,0,0,[[0,'#1b1a20'],[1,'#0b0b10']]));
+for(const d of['M-48-520C-80-380-140-190-182-34','M-22-500C-48-370-96-200-128-34','M8-500C10-440 12-380 16-318','M36-510C74-370 128-190 160-32','M58-520C110-380 176-200 214-36'])L(d,'#30303a',3.5);
+c.restore();
+// neck, inner kimono
+F('M-16-850L34-846L46-782L-30-782Z','#7d5a4e');F('M-28-806L52-812L86-690L84-548L-30-548Z','#3f3d28');F('M-6-822L16-826L64-690L48-672Z','#c9c6c4');F('M46-826L58-818L68-716L60-690Z','#a9a6a6');
+// haori
+F('M-14-826C-66-812-104-790-112-738C-122-650-104-590-122-505C-146-400-226-330-338-300C-300-284-262-292-232-272C-196-286-160-262-128-244C-88-262-52-272-24-300C14-330 30-372 40-430C52-520 56-600 40-690C28-744 4-790-14-826Z',G(-120,-820,-60,-250,[[0,'#6b2226'],[.55,'#47161b'],[1,'#22090e']]));
+for(const d of['M-84-720C-88-610-78-540-106-440C-128-370-178-322-232-296','M-40-650C-34-540-44-440-78-360C-96-316-120-286-140-268','M8-660C20-560 10-440-30-330'])L(d,'#1f080c',5);
+F('M-14-828L6-826C36-770 56-700 58-610C58-540 50-470 40-430L22-440C34-520 38-600 24-690C14-744-4-790-14-828Z','#2a0c11');
+F('M-112-574C-60-556 20-552 84-566L86-534C20-520-64-524-118-540Z','#12090c');
+// back sleeve
+F('M-92-790C-136-760-162-690-172-610C-176-570-204-520-232-478C-180-462-120-476-84-502C-66-560-50-650-54-740Z',G(-160,-780,-120,-470,[[0,'#59191e'],[1,'#260a0f']]));L('M-98-740C-118-660-126-580-160-500','#1f080c',5);
+// head, in profile
+F('M-46-930C-48-972-10-996 26-986C56-978 66-950 62-926L74-896C76-890 70-887 65-886L67-876L62-871L64-862C62-846 48-838 32-838C14-838-2-846-14-862Z','#a87f70');
+F('M-46-930C-44-890-30-862-14-850L10-846C2-880 6-900 14-912L40-930Z','#5d3f39');L('M47-908Q55-911 62-907','#160b0c',4);L('M50-901Q56-899 60-901','#160b0c',5);
+L('M44-934Q54-926 56-914','#8d2b25',5);
+// scalp hair, tie, locks
+F('M-58-900C-78-950-60-1002-14-1014C34-1026 72-1000 72-956C62-972 50-972 38-962C28-940 18-926 12-898C6-876-2-862-16-850C-34-862-50-880-58-900Z','#0e090c');
+for(const d of['M56-984C20-1000-20-990-46-964','M34-966C6-972-24-966-44-956','M16-932C-6-948-26-952-44-950'])L(d,'#34201f',3.5);
+F('M-66-986L-38-976L-34-938L-62-934Z','#8d2b25');
+lock([[34,-996],[72,-1000],[90,-960],[84,-906]],17,5,0,'#0e090c','#6d2f28');lock([[26,-992],[60,-984],[66,-944],[56,-916]],15,4,2,'#0e090c','#5a2824');lock([[42,-998],[88,-1010],[112,-976],[116,-940]],13,5,1,'#0e090c','#74322a');
+lock([[8,-960],[26,-920],[20,-870],[34,-800]],19,9,1,'#0e090c','#6d2f28');lock([[-4,-950],[2,-890],[-14,-840],[6,-744]],24,12,3,'#0e090c','#6d2f28');lock([[-22,-940],[-26,-870],[-50,-800],[-34,-700]],30,14,4,'#0b0709','#5a2824');lock([[-34,-930],[-60,-860],[-90,-790],[-86,-660]],30,16,5,'#0b0709','#5a2824');
+// sword, arm
+const{w:[wx,wy],b,len}=POSE[p],sx=-16,sy=-778,ang=Math.atan2(wy-sy,wx-sx),nx=-Math.sin(ang),ny=Math.cos(ang),D=Math.hypot(wx-sx,wy-sy);
+c.save();c.translate(wx,wy);c.rotate(b*Math.PI/180);
+F('M-70-8L86-10L86 8L-70 10Z','#191318');for(let i=0;i<8;i++)F(`M${-62+i*18} 0l7-7l7 7l-7 7Z`,'#6e5a48');
+c.shadowColor='rgba(255,50,35,1)';for(const s of[70,34,12]){c.shadowBlur=s*Z;F(`M92-9Q${92+len*.55}-24 ${92+len} 0Q${92+len*.55}-4 92 8Z`,'#d92b24')}c.shadowBlur=0;
+F(`M92-9Q${92+len*.55}-24 ${92+len} 0Q${92+len*.55}-4 92 8Z`,G(92,0,92+len,0,[[0,'#8c1519'],[.45,'#e5352b'],[1,'#ffc2a8']]));L(`M100 3Q${92+len*.55}-8 ${86+len}-1`,'#ffd9c8',2.6);
+F('M82-23L93-23L93 22L82 22Z','#6b5838');F('M8-15C28-20 52-18 60-10L60 10C46 18 18 18 6 12Z','#a87f70');for(const x of[22,35,48])L(`M${x}-14V13`,'#6a463d',3);c.restore();
+const ex=wx-Math.cos(ang)*34,ey=wy-Math.sin(ang)*34,hang=p==='low'?95:175,sl=`M${sx-44} ${sy-30}C${sx+10} ${sy-52} ${sx+Math.cos(ang)*D*.55-nx*46} ${sy+Math.sin(ang)*D*.55-ny*46} ${ex-nx*30} ${ey-ny*30}L${ex+nx*22} ${ey+ny*22}C${ex-8} ${ey+hang*.5} ${ex-34} ${ey+hang*.8} ${ex-62} ${ey+hang}C${ex-96} ${ey+hang*.95} ${sx+Math.cos(ang)*D*.42} ${sy+Math.sin(ang)*D*.42+118} ${sx+34} ${sy+138}C${sx-20} ${sy+120} ${sx-56} ${sy+50} ${sx-44} ${sy-30}Z`;
+L(`M${ex} ${ey}L${wx+Math.cos(ang)*4} ${wy+Math.sin(ang)*4}`,'#8d6a5d',27);
+F(sl,G(sx,sy-60,sx+60,sy+190,[[0,'#7d292c'],[.55,'#4f181d'],[1,'#260a0f']]));
+L(`M${ex-8} ${ey+22}C${ex-60} ${ey+70} ${ex-70} ${ey+hang*.6} ${ex-66} ${ey+hang*.9}`,'#1f080c',5);L(`M${sx+20} ${sy+10}C${sx+70} ${sy+36} ${sx+80} ${sy+70} ${sx+66} ${sy+112}`,'#1f080c',5);
+// hanafuda earring
+c.save();c.translate(16,-858);c.rotate(.2);F('M-9 8H11V46H-9Z','#efe9e2');F('M-9 38H11V46H-9Z','#4a4348');c.fillStyle='#c22f27';c.beginPath();c.arc(1,18,5,0,7);c.fill();L('M1 0V8','#c9b48a',2);c.restore();
+// settle the colours into the night
+c.save();c.globalCompositeOperation='source-atop';c.fillStyle='rgba(2,14,26,.34)';c.fillRect(-OX,-OY,1580,1460);c.restore();
+// rim light from the sky, upper right
+const[rm,g]=mk();g.setTransform(1,0,0,1,0,0);g.drawImage(cv,0,0);g.globalCompositeOperation='destination-out';const o=Math.max(1.3,5.5*Z);g.drawImage(cv,-o,o*.8);g.globalCompositeOperation='source-in';g.fillStyle='#7ff0d8';g.fillRect(0,0,rm.width,rm.height);
+c.setTransform(1,0,0,1,0,0);c.globalAlpha=.8;c.drawImage(rm,0,0);c.globalAlpha=1;return{cv,OX,OY,Z}}
 
-  // apply tweaks to DOM
-  function applyTweaks(t) {
-    document.documentElement.setAttribute('data-accent', t.accent);
-    document.documentElement.setAttribute('data-density', t.density);
-    document.getElementById('cveBanner').style.display = t.showCveBanner ? '' : 'none';
-    // reflect in controls
-    document.querySelectorAll('#accentSwatches .swatch').forEach(b =>
-      b.setAttribute('data-active', b.dataset.accent === t.accent));
-    document.querySelectorAll('#densitySeg button').forEach(b =>
-      b.setAttribute('data-active', b.dataset.density === t.density));
-    document.querySelectorAll('#bannerSeg button').forEach(b =>
-      b.setAttribute('data-active', b.dataset.banner === String(t.showCveBanner)));
-  }
-  const state = { ...TWEAKS };
-  applyTweaks(state);
-
-  function setKey(k, v) {
-    state[k] = v;
-    applyTweaks(state);
-    try {
-      window.parent.postMessage({ type: '__edit_mode_set_keys', edits: { [k]: v } }, '*');
-    } catch (e) {}
-  }
-
-  document.querySelectorAll('#accentSwatches .swatch').forEach(b =>
-    b.addEventListener('click', () => setKey('accent', b.dataset.accent)));
-  document.querySelectorAll('#densitySeg button').forEach(b =>
-    b.addEventListener('click', () => setKey('density', b.dataset.density)));
-  document.querySelectorAll('#bannerSeg button').forEach(b =>
-    b.addEventListener('click', () => setKey('showCveBanner', b.dataset.banner === 'true')));
-
-  // edit mode bridge
-  window.addEventListener('message', (e) => {
-    if (e.data?.type === '__activate_edit_mode') document.getElementById('tweaks').setAttribute('data-open', 'true');
-    if (e.data?.type === '__deactivate_edit_mode') document.getElementById('tweaks').removeAttribute('data-open');
-  });
-  document.getElementById('tweakClose').addEventListener('click', () =>
-    document.getElementById('tweaks').removeAttribute('data-open'));
-  try { window.parent.postMessage({ type: '__edit_mode_available' }, '*'); } catch (e) {}
-
-  // Resume view toggle
-  document.querySelectorAll('[data-view-btn]').forEach(btn =>
-    btn.addEventListener('click', () => {
-      const v = btn.dataset.viewBtn;
-      const wrap = document.getElementById('resumeWrap');
-      wrap.setAttribute('data-view', v);
-      document.querySelectorAll('[data-view-btn]').forEach(b =>
-        b.setAttribute('data-active', b.dataset.viewBtn === v));
-    }));
-
-  // Repos — only confirmed-real repos on github.com/shreyaschavhan.
-  // Star/fork counts left blank where not verified; edit freely.
-  const repos = [
-    { name: 'oscp-pre-preparation-plan-and-notes', desc: 'My OSCP Pre-Preparation Phase. I\'m not sure if I\'ll be able to afford the exam but what counts is trying and learning things. I\'m gonna give it a try. [Start Date: 21st March 2022]', stars: 572, forks: 109, lang: 'Markdown', color: '#083fa1' },
-    { name: 'linux-commands-cheatsheet', desc: 'All useful Linux commands (for OSCP & daily pen-testing usage).', stars: 234, forks: 31, lang: 'Shell', color: '#89e051' },
-    { name: 'advanced-sql-injection-for-awae', desc: 'Advanced SQL injection — notes and payloads I built while preparing for AWAE / OSWE.', stars: 208, forks: 36, lang: 'Markdown', color: '#083fa1' },
-    { name: '10000-h1-disclosed-reports', desc: '10,000 HackerOne disclosed reports — scraped, indexed, searchable.', stars: 120, forks: 21, lang: 'Python', color: '#3572A5' },
-    { name: 'python-for-awae', desc: 'Python for AWAE (Advanced Web Attacks and Exploitation).', stars: 104, forks: 18, lang: 'Python', color: '#3572A5' },
-    { name: 'oswe-awae-pre-preperation-plan-and-notes', desc: 'My OSWE pre-preparation (i.e. before actually buying the course) phase plan and notes.', stars: null, forks: null, lang: 'Markdown', color: '#083fa1' },
-  ];
-  const reposGrid = document.getElementById('reposGrid');
-  repos.forEach(r => {
-    const a = document.createElement('a');
-    a.className = 'repo';
-    a.href = `https://github.com/shreyaschavhan/${r.name}`;
-    a.target = '_blank'; a.rel = 'noopener';
-    const starHtml = r.stars != null
-      ? `<div class="stars"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.28l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z"/></svg>${r.stars.toLocaleString()}</div>`
-      : `<div class="stars" style="opacity:.55">view on github ↗</div>`;
-    const forkHtml = r.forks != null ? `<span>⑂ ${r.forks}</span>` : '';
-    a.innerHTML = `
-      <div class="top">
-        <div class="name"><span class="slash">shreyaschavhan /</span> ${r.name}</div>
-        ${starHtml}
-      </div>
-      <p class="desc">${r.desc}</p>
-      <div class="footer">
-        <span class="lang"><span class="d" style="background:${r.color}"></span>${r.lang}</span>
-        ${forkHtml}
-      </div>
-    `;
-    reposGrid.appendChild(a);
-  });
-
-  // Posts live in /blog (built by scripts/build-blog.mjs)
-  const posts = [
-    { date: 'technical', title: 'Using Bit Shifting &amp; Bit Masking to optimize blind SQL extraction (8 requests per character)', tag: 'web →', url: './blog/bit-shifting-blind-sqli/', local: true },
-    { date: 'journey', title: 'I studied 170+ hrs of top hacker interviews to understand what I was doing wrong', tag: 'essay →', url: './blog/top-hacker-interviews/', local: true },
-    { date: 'faq', title: 'Is it realistic to expect a bug in 100 hrs?', tag: 'faq →', url: './blog/a-bug-in-100-hours/', local: true },
-    { date: 'methodology', title: 'The 4M Methodology for choosing the right bug bounty programs to hunt on — cross-applying finance to bug bounty', tag: 'strategy →', url: './blog/4m-methodology/', local: true },
-    { date: 'essay', title: 'Year in Bug Bounties — from $0 to $25,700 in 12 months: stats, graphs, learnings, experiences, plan', tag: 'recap →', url: './blog/year-in-bug-bounties/', local: true },
-    { date: 'methodology', title: 'My study methodology as a bug bounty hunter', tag: 'learning →', url: './blog/study-methodology/', local: true },
-    { date: 'journey', title: 'Roadmap I followed to make $15,000+ in bounties in my first 8 months', tag: 'roadmap →', url: './blog/roadmap-first-8-months/', local: true },
-  ];
-  const blogList = document.getElementById('blogList');
-  posts.forEach(p => {
-    const a = document.createElement('a');
-    a.className = 'post';
-    a.href = p.url;
-    if (!p.local) { a.target = '_blank'; a.rel = 'noopener'; }
-    a.innerHTML = `<div class="date mono">${p.date}</div><div class="title">${p.title}</div><div class="read">${p.tag}</div>`;
-    blogList.appendChild(a);
-  });
-
-  // Reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('in'); });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // Email — assembled at runtime so CDNs can't rewrite it to "[email protected]"
-  (function () {
-    const u = ['c','h','a','v','h','a','n','s','h','r','e','y','a','s'].join('');
-    const d = ['g','m','a','i','l','.','c','o','m'].join('');
-    const addr = u + String.fromCharCode(64) + d;
-    const setMail = (el, text) => {
-      if (!el) return;
-      el.href = 'mailto:' + addr;
-      if (text === true) el.textContent = addr;
-      else if (typeof text === 'string') el.textContent = text;
-    };
-    setMail(document.getElementById('navMail'));
-    setMail(document.getElementById('directMail'), true);
-    setMail(document.getElementById('socMail'));
-    const sv = document.getElementById('socMailV'); if (sv) sv.textContent = addr;
-    const rm = document.getElementById('resumeMail'); if (rm) rm.textContent = addr;
-  })();
-
-  // Contact form → Web3Forms
-  (function () {
-    const form = document.getElementById('cform');
-    if (!form) return;
-    const btn = document.getElementById('cf-send');
-    const btnTxt = document.getElementById('cf-btn-txt');
-    const status = document.getElementById('cf-status');
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      if (form.botcheck && form.botcheck.checked) return; // honeypot
-      status.removeAttribute('data-kind');
-      status.textContent = '';
-
-      // simple validation
-      const required = ['name','email','message'];
-      for (const k of required) {
-        const f = form.elements[k];
-        if (!f.value.trim()) {
-          status.textContent = '✗ ' + k + ' is required.';
-          status.setAttribute('data-kind','err');
-          f.focus();
-          return;
-        }
-      }
-
-      btn.setAttribute('disabled','true');
-      btnTxt.textContent = 'sending…';
-      status.textContent = '';
-
-      try {
-        const data = new FormData(form);
-        const res = await fetch('https://api.web3forms.com/submit', {
-          method: 'POST',
-          body: data,
-        });
-        const json = await res.json().catch(() => ({}));
-        if (res.ok && json.success !== false) {
-          status.textContent = '✓ sent — i\'ll get back within a day or two.';
-          status.setAttribute('data-kind','ok');
-          form.reset();
-          btnTxt.textContent = 'sent ✓';
-          setTimeout(() => { btnTxt.textContent = 'send another'; btn.removeAttribute('disabled'); }, 1500);
-        } else {
-          throw new Error(json.message || 'request failed');
-        }
-      } catch (err) {
-        status.textContent = '✗ couldn\'t send — try emailing me directly?';
-        status.setAttribute('data-kind','err');
-        btnTxt.textContent = 'send message';
-        btn.removeAttribute('disabled');
-      }
-    });
-  })();
+const cv=document.getElementById('sky');cv.width=W*1.5;const c=cv.getContext('2d'),K=1.5,layer=f=>{const q=document.createElement('canvas');q.width=W*K;q.height=H*K;const g=q.getContext('2d');g.scale(K,K);f(g);return q};
+sd=9081;
+const bg=layer(c=>{sky(c,[[0,'#030814'],[.6,'#0a2434'],[1,'#164250']]);stars(c,700,560)});
+const n1=noise(),n2=noise(),n3=noise();
+const V={po:'low',s:235,x:770};
+const PO=V.po,HS=V.s,MX=V.x+DX;let tip;
+const far=layer(c=>{ridge(c,590,170,3,'#123646','#1f5560');mist(c,650,50,'70,165,160',.22);ridge(c,672,110,4,'#0a1f2c','#0f3038')});
+const fg=layer(c=>{const g=ridge(c,745,50,2,'#0a0410','#08030a',0);for(let i=0;i<26;i++){const x=i<15?rr(0,470):rr(1040+DX,W);pine(c,x,g(x)+8,rr(70,200),'#0a0410')}const y=g(MX)+5,t=heroTip(PO),k=HS/1000,w=POSE[PO].w,an=POSE[PO].b*Math.PI/180,ln=POSE[PO].len;tip=[MX+t[0]*k,y+t[1]*k];glow(c,tip[0],tip[1],Math.max(70,HS*.6),'255,90,60',.3);
+const m=hero(PO,HS*K),q=m.cv.getContext('2d');q.globalCompositeOperation='source-atop';q.fillStyle=`rgba(9,3,9,.95)`;q.fillRect(0,0,m.cv.width,m.cv.height);
+const put=()=>c.drawImage(m.cv,MX-m.OX*k,y-m.OY*k,m.cv.width/K,m.cv.height/K);put();
+c.save();c.translate(MX+w[0]*k,y+w[1]*k);c.rotate(an);c.scale(k,k);const bl=new Path2D(`M94-9Q${92+ln*.55}-24 ${92+ln} 0Q${92+ln*.55}-4 94 8Z`);c.shadowColor='#ff3a28';for(const u of[46,20,8]){c.shadowBlur=u;c.fillStyle='#f0402f';c.fill(bl)}c.shadowBlur=0;c.strokeStyle='#ffe0d2';c.lineWidth=3;c.stroke(new Path2D(`M104 0Q${92+ln*.55}-13 ${88+ln}-1`));c.restore();
+grass(c,g,700,16,'#090309',.4);
+const v=c.createLinearGradient(0,H-70,0,H);v.addColorStop(0,'rgba(8,3,10,0)');v.addColorStop(1,'#08030a');c.fillStyle=v;c.fillRect(0,H-70,W,70);
+for(let i=0;i<9000;i++){c.fillStyle=R()<.5?'rgba(255,255,255,.03)':'rgba(0,0,0,.05)';c.fillRect(R()*W,R()*H,1.3,1.3)}});
+// the slash leaves the blade, curls round and opens out into the aurora
+const P=[tip,[1420+DX,600],[1130+DX,10],[-90,215]],bz=t=>{const u=1-t;return[0,1].map(i=>u*u*u*P[0][i]+3*u*u*t*P[1][i]+3*u*t*t*P[2][i]+t*t*t*P[3][i])};
+// even spacing along the curve
+const LEN=[0];{let a=bz(0);for(let i=1;i<=800;i++){const b=bz(i/800);LEN.push(LEN[i-1]+Math.hypot(b[0]-a[0],b[1]-a[1]));a=b}}
+const at=t=>{const l=Math.max(0,Math.min(1,t))*LEN[800];let a=0,b=800;while(b-a>1){const m=a+b>>1;LEN[m]<=l?a=m:b=m}return bz((a+(l-LEN[a])/(LEN[b]-LEN[a]||1))/800)},N=Math.round(LEN[800]/3),PT=Array.from({length:N},(_,i)=>at(i/(N-1)));
+const strip=k=>{const q=document.createElement('canvas');q.width=16;q.height=256;const g=q.getContext('2d');g.fillStyle=lg(g,0,256,[[0,`rgba(${k},0)`],[.55,`rgba(${k},.35)`],[.88,`rgba(${k},1)`],[1,`rgba(${k},0)`]]);g.fillRect(0,0,16,256);const e=g.createLinearGradient(0,0,16,0);e.addColorStop(0,'rgba(0,0,0,0)');e.addColorStop(.5,'#000');e.addColorStop(1,'rgba(0,0,0,0)');g.globalCompositeOperation='destination-in';g.fillStyle=e;g.fillRect(0,0,16,256);return q};
+const CU=[[strip('255,60,75'),1,.17,0],[strip('255,120,70'),1.3,.1,40],[strip('190,60,220'),1.75,.085,90]];
+const BITS=[...'SHREYAS CHAVHAN'].map(q=>q.charCodeAt(0).toString(2).padStart(8,'0')).join('');
+const D=[...BITS].map((b,i)=>({b,t:.95-.9*i/119,dx:rr(-12,12),dy:12+Math.pow(R(),1.6)*80,s:rr(13,27),r:rr(-.5,.5),p:rr(0,6.3),a:rr(.5,1)}));
+function draw(T){c.setTransform(1,0,0,1,0,0);c.drawImage(bg,0,0);c.setTransform(K,0,0,K,0,0);c.globalCompositeOperation='lighter';
+const wob=(x,t)=>(n1(x/190+T*.06)-.5)*90*Math.min(1,t*2.2)+(n1(x/50+80-T*.09)-.5)*22*t;
+for(const[im,hs,a,o]of CU)for(let i=0;i<N;i++){const t=i/(N-1),[x,y0]=PT[i],y=y0+wob(x,t)-o*.25*t,h=(26+t*230*(.55+n2(t*27+o+T*.12)))*hs;c.globalAlpha=Math.min(1,a*.8*(.35+1.2*n3(t*66+o-T*.2))*(1-.35*t)*Math.min(1,(1-t)*8));c.drawImage(im,x-6,y-h,12,h+h*.14)}
+c.globalCompositeOperation='source-over';c.globalAlpha=1;c.drawImage(far,0,0,W,H);c.globalCompositeOperation='lighter';
+const E=[];for(let i=0;i<=120;i++){const t=i/120*.62,q=at(t);q[1]+=wob(q[0],t);E.push(q)}
+for(const[w,k,al]of[[20,'90,255,215',.1],[13,'90,255,215',.16],[7,'170,255,235',.4],[2.6,'255,255,255',.95]]){const L=[],Q=[];E.forEach((q,i)=>{const m=E[Math.max(0,i-1)],n=E[Math.min(120,i+1)],l=Math.hypot(n[0]-m[0],n[1]-m[1])||1,z=w/2*Math.pow(1-i/120,.8)*Math.min(1,.45+i/22);L.push([q[0]-(n[1]-m[1])/l*z,q[1]+(n[0]-m[0])/l*z]);Q.unshift([q[0]+(n[1]-m[1])/l*z,q[1]-(n[0]-m[0])/l*z])});c.globalAlpha=al;const gr=c.createRadialGradient(...tip,0,...tip,330);gr.addColorStop(0,w<3?'#ffe0d0':'#ff4a35');gr.addColorStop(.35,w<3?'#fff':'#ff8f66');gr.addColorStop(1,w<3?'#fff':'#ff6a55');c.fillStyle=gr;c.beginPath();[...L,...Q].forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.fill()}
+c.globalCompositeOperation='source-over';c.textAlign='center';for(const d of D){const[x,y]=at(d.t);c.save();c.translate(x+d.dx+Math.sin(T*.5+d.p)*4,y+wob(x,d.t)+d.dy+Math.sin(T*.7+d.p)*5);c.rotate(d.r+Math.sin(T*.3+d.p)*.12);c.globalAlpha=d.a*(1-d.dy/150);c.fillStyle=d.b==='1'?'#ff8f66':'#d6fff3';c.font=`500 ${d.s}px Geist,system-ui,sans-serif`;c.fillText(d.b,0,0);c.restore()}
+c.globalAlpha=1;c.setTransform(1,0,0,1,0,0);c.drawImage(fg,0,0);}
+for(const l of[bg,far]){const g=l.getContext('2d');g.globalCompositeOperation='source-atop';g.save();g.globalCompositeOperation='color';g.globalAlpha=.8;if(l===bg){g.fillStyle='#3a1238';g.fillRect(0,0,W,H)}g.restore();if(l===far){g.fillStyle='rgba(38,8,30,.72)';g.fillRect(0,0,W,H);glow(g,MX+10,640,330,'205,75,125',.34)}}
+let T=20,last=0,seen=true,on=!matchMedia('(prefers-reduced-motion: reduce)').matches;const btn=document.getElementById('pause'),label=()=>btn.textContent=on?'Pause sky':'Move sky';
+function tick(now){if(!on||!seen||document.hidden)return void(last=0);if(!last||now-last>40){T+=last?Math.min(.1,(now-last)/1000):0;last=now;draw(T)}requestAnimationFrame(tick)}
+const go=()=>{last=0;requestAnimationFrame(tick)};btn.hidden=false;label();draw(T);document.fonts.ready.then(()=>draw(T));
+btn.onclick=()=>{on=!on;label();go()};let was=true;new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen&&!was)go();was=seen}).observe(cv);document.addEventListener('visibilitychange',()=>{if(!document.hidden)go()});go();
+}
 </script>
 </body>
 </html>
