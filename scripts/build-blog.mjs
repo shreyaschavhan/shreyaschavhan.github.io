@@ -2,7 +2,8 @@
 // Builds /blog from the public Notion blog. No dependencies.
 //   node scripts/build-blog.mjs            fetch from Notion, then build
 //   node scripts/build-blog.mjs --cached   rebuild from .notion-cache (after CSS/template edits)
-import { mkdir, readFile, writeFile, readdir, access } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, writeFile, readdir, rename, unlink, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -128,7 +129,9 @@ async function fetchAll() {
 
 /* ---------- images ---------- */
 const EXT = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif', 'image/webp': 'webp', 'image/avif': 'avif' };
-async function saveImage(source, blockId, slug, name) {
+// Named by content identity, not position, so edits in Notion can never pair a figure with an old picture.
+async function saveImage(source, blockId, slug) {
+  const name = createHash('sha256').update(`${blockId} ${source}`).digest('hex').slice(0, 12);
   const dir = path.join(ROOT, 'assets', 'blog', slug);
   await mkdir(dir, { recursive: true });
   const have = (await readdir(dir)).find((f) => f.replace(/\.\w+$/, '') === name);
@@ -137,9 +140,19 @@ async function saveImage(source, blockId, slug, name) {
     const r = await fetch(`${NOTION}/image/${encodeURIComponent(source)}?table=block&id=${blockId}&spaceId=${SPACE}&width=1600&cache=v2`, { signal: AbortSignal.timeout(40000) });
     const ext = EXT[r.headers.get('content-type')?.split(';')[0]];
     if (!r.ok || !ext) throw new Error(`image ${slug}/${name}: HTTP ${r.status} ${r.headers.get('content-type')}`);
-    await writeFile(path.join(dir, `${name}.${ext}`), Buffer.from(await r.arrayBuffer()));
+    const file = path.join(dir, `${name}.${ext}`);
+    await writeFile(`${file}.part`, Buffer.from(await r.arrayBuffer()));
+    await rename(`${file}.part`, file);
     return `/assets/blog/${slug}/${name}.${ext}`;
   });
+}
+
+async function pruneImages(slug, keep) {
+  const dir = path.join(ROOT, 'assets', 'blog', slug);
+  if (!(await exists(dir))) return;
+  for (const f of await readdir(dir)) {
+    if (/^(?:[0-9a-f]{12}|\d\d|cover)\.\w+(?:\.part)?$/.test(f) && !keep.has(`/assets/blog/${slug}/${f}`)) await unlink(path.join(dir, f));
+  }
 }
 
 /* ---------- render ---------- */
@@ -151,8 +164,8 @@ function href(url) {
   if (id && s.startsWith('/')) return `${NOTION}/${id}`;
   return /^(https?:|mailto:)/i.test(s) ? s : null;
 }
-function link(url, html, cls = '') {
-  const u = href(url);
+function link(url, html, cls = '', local = true) {
+  const u = local ? href(url) : url;
   if (!u) return html;
   return `<a${cls ? ` class="${cls}"` : ''} href="${esc(u)}"${u.startsWith('/') ? '' : ' target="_blank" rel="noopener noreferrer"'}>${html}</a>`;
 }
@@ -196,14 +209,14 @@ async function renderPost(page, post, tweets) {
   const levels = HEADS.filter((h) => used.includes(h));
   const flat = used.find((t) => HEADS.includes(t)) !== levels[0];
 
-  const card = (url, title, note) => link(url, `<span>${esc(title)}</span><small>${esc(note)}</small>`, 'card');
+  const card = (url, title, note, local = true) => link(url, `<span>${esc(title)}</span><small>${esc(note)}</small>`, 'card', local);
   const kids = (b) => list(b.content ?? []);
   function list(idsIn) {
     let out = ''; let open = '';
     for (const id of idsIn) {
       const b = blocks[id];
       const tag = b.type === 'bulleted_list' ? 'ul' : b.type === 'numbered_list' ? 'ol' : '';
-      if (tag !== open) { if (open) out += `</${open}>`; if (tag) out += `<${tag}>`; open = tag; }
+      if (tag !== open) { if (open) out += `</${open}>`; if (tag) out += tag === 'ol' && b.format?.list_start_index > 1 ? `<ol start="${Number(b.format.list_start_index)}">` : `<${tag}>`; open = tag; }
       out += block(id, b);
     }
     return open ? `${out}</${open}>` : out;
@@ -234,7 +247,7 @@ async function renderPost(page, post, tweets) {
       }
       case 'image': {
         const n = ++figure; const key = `@@IMG${n}@@`; const f = b.format ?? {};
-        jobs.push({ key, source: p.source[0][0], id, name: String(n).padStart(2, '0') });
+        jobs.push({ key, source: p.source[0][0], id });
         const w = Math.round(f.block_width || 0); const h = Math.round(w * (f.block_aspect_ratio || 0));
         const cap = inline(p.caption, blocks);
         return `<figure><a href="${key}" class="zoom"><img src="${key}" alt="${esc(plain(p.caption) || `Figure ${n}: ${section}`)}"${w && h ? ` width="${w}" height="${h}"` : ''} loading="lazy" decoding="async"></a>${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
@@ -260,7 +273,7 @@ async function renderPost(page, post, tweets) {
       }
       case 'collection_view': {
         const cid = b.collection_id ?? b.format?.collection_pointer?.id;
-        return card(notionUrl(page.id), plain(page.collections[cid]?.name) || 'Database', 'browse on Notion');
+        return card(notionUrl(page.id), plain(page.collections[cid]?.name) || 'Database', 'browse on Notion', false); // the rows only exist on Notion
       }
       case 'page': return card(notionUrl(id), plain(p.title), 'open on Notion');
       case 'table_of_contents': return ''; // replaced by the sidebar
@@ -270,10 +283,11 @@ async function renderPost(page, post, tweets) {
   }
   let body = list(root.content ?? []);
   body = body.replace(/(?:<hr>)+$/, '');
-  await pool(jobs, 5, async (j) => { j.url = await saveImage(j.source, j.id, post.slug, j.name); });
+  await pool(jobs, 5, async (j) => { j.url = await saveImage(j.source, j.id, post.slug); });
   body = body.replace(/@@IMG(\d+)@@/g, (_, n) => jobs[n - 1].url);
-  const cover = root.format?.page_cover ? await saveImage(root.format.page_cover, page.id, post.slug, 'cover') : null;
-  return { body, toc, cover, figures: figure };
+  const cover = root.format?.page_cover ? await saveImage(root.format.page_cover, page.id, post.slug) : null;
+  if (body.includes(`href="/blog/${post.slug}/"`)) throw new Error(`${post.slug}: links to itself`);
+  return { body, toc, cover, figures: figure, images: new Set([cover, ...jobs.map((j) => j.url)]) };
 }
 
 /* ---------- templates ---------- */
@@ -382,4 +396,5 @@ for (const [i, p] of posts.entries()) {
   console.log(`${p.slug}: ${p.figures} images, ${p.toc.length} headings, ${p.minutes} min`);
 }
 await writeFile(path.join(ROOT, 'blog', 'index.html'), indexPage(posts));
+for (const p of posts) if (p.images) await pruneImages(p.slug, p.images); // only after every page is written
 console.log(`index: ${posts.length} posts`);
