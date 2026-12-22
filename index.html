@@ -30,40 +30,37 @@ h1,h2,p,ul{margin:0;padding:0}ul{list-style:none}h1,h2{font-family:Newsreader,Ge
 a{color:var(--ink);text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#74526a}a:hover{text-decoration-color:var(--hot)}:focus-visible{outline:2px solid var(--hot);outline-offset:4px;border-radius:2px}
 header{position:relative;height:100svh;min-height:560px;background:linear-gradient(#150414,#2c0c2c 60%,#08030a);overflow:hidden}
 canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 100%}
-nav{position:absolute;z-index:1;top:0;left:0;right:0;display:flex;gap:26px;padding:24px var(--pad);font-size:15px}nav a{text-decoration:none;padding:4px 0}nav a:hover{text-decoration:underline}
 .hi{position:absolute;left:var(--pad);bottom:clamp(40px,9svh,92px);max-width:440px;color:#ecdfe7}
-.hi h1{font-size:clamp(40px,4.6vw,68px);letter-spacing:-.015em;white-space:nowrap}.hi p{margin-top:14px;font-size:17px;line-height:1.5}.go{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px}
+.hi h1{font-size:clamp(40px,4.6vw,68px);letter-spacing:-.015em;white-space:nowrap}.hi p{margin-top:14px;font-size:17px;line-height:1.5}.go{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:16px}.go a{padding:4px 0}
 main{max-width:calc(760px + 2*var(--pad));margin:auto;padding:0 var(--pad)}section{padding-top:clamp(72px,11vh,120px);scroll-margin-top:0}h2{font-size:32px;margin-bottom:22px;text-align:center}
 .rows a{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 0;border-top:1px solid var(--line);text-decoration:none}.rows li:last-child a{border-bottom:1px solid var(--line)}
 .rows b{font:400 23px/1.3 Newsreader,Georgia,serif;color:var(--ink);text-decoration:underline transparent;text-decoration-thickness:1px;text-underline-offset:5px;transition:text-decoration-color .15s}.rows a:hover b{text-decoration-color:var(--hot)}
 .d{display:block;margin-top:4px;max-width:58ch;color:var(--body)}.rows .when{grid-column:1/-1}.when{color:var(--dim);font-size:15px;line-height:1.7}.sc{color:var(--ink);font-size:18px;text-align:right}.sc small{display:block;color:var(--dim);font-size:13px}
 .posts a{padding:15px 0}.more{margin-top:18px}.more,#contact{text-align:center}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;margin-top:16px}.links a{padding:3px 0;display:inline-block}footer{height:clamp(120px,24vh,220px);background:radial-gradient(60% 100% at 50% 100%,rgba(184,50,95,.32),transparent)}
-@media(max-width:700px),(max-width:1000px) and (orientation:portrait){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:58svh;object-position:70% 100%}nav{gap:20px;padding-top:16px;justify-content:center}.go{justify-content:center}.hi{position:static;max-width:none;padding:14px var(--pad) 0;text-align:center}.rows a{gap:4px 16px}.d{max-width:none}}
+@media(max-width:700px),(max-width:1000px) and (orientation:portrait){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:58svh;object-position:70% 100%}.go{justify-content:center}.hi{position:static;max-width:none;padding:14px var(--pad) 0;text-align:center}.rows a{gap:4px 16px}.d{max-width:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-main:focus{outline:0}
+main:focus{outline:0}.hi p,h2{text-wrap:balance}
 .skip{position:fixed;top:8px;left:8px;z-index:9;padding:10px 14px;background:var(--ink);color:var(--bg);transform:translateY(-200%)}.skip:focus{transform:none}
 #card .x{position:absolute;left:auto;right:6px;top:6px;width:36px;height:36px;padding:0;border:0;background:none;color:var(--body);font:22px/1 Geist,system-ui,sans-serif;cursor:pointer}#card b{padding-right:24px}
 .hi .hint{color:var(--hot);font-size:15px}
-@media(max-height:480px) and (orientation:landscape){header{min-height:0}.hi{bottom:22px}.hi h1{font-size:34px}.hi p{margin-top:6px;font-size:15px}.go{margin-top:8px}nav{padding-top:12px}}
+@media(max-height:480px) and (orientation:landscape){header{min-height:0}.hi{bottom:22px}.hi h1{font-size:34px}.hi p{margin-top:6px;font-size:15px}.go{margin-top:8px}}
 .cuts button{position:absolute;left:0;top:0;padding:0;border:0;border-radius:50%;background:none;color:#ecdfe7;font:14px/1.3 Geist,system-ui,sans-serif;cursor:pointer}
 
 #card{position:absolute;z-index:3;width:306px;padding:18px 20px;border-radius:10px;background:rgba(18,5,18,.98);box-shadow:0 0 0 1px #56264a,0 18px 50px rgba(0,0,0,.55);font-size:15px;line-height:1.5}#card b{display:block;font-weight:500;font-size:18px;line-height:1.35;color:var(--ink)}#card .m{margin-top:6px;color:var(--hot)}#card .t{margin:8px 0 10px;color:var(--body)}
 @media(max-height:480px) and (orientation:landscape){#card{width:280px;padding:12px 16px;font-size:14px;line-height:1.4}#card b{font-size:16px}}
 @media(max-width:700px),(max-width:1000px) and (orientation:portrait){#card{position:relative;margin:14px var(--pad) 6px;width:auto}}
-nav{pointer-events:none}nav a{pointer-events:auto}
 /* title card: scene on top, name centred on the ground below it */
-@media(min-width:701px) and (min-height:481px){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:66svh}nav{justify-content:center}.hi{position:static;max-width:none;padding:6px var(--pad) 0;text-align:center}.hi h1{font-size:clamp(52px,6vw,88px)}.go{justify-content:center}}
+@media(min-width:701px) and (min-height:481px){header{height:auto;min-height:0;background:var(--bg)}canvas{position:static;display:block;height:66svh}.hi{position:static;max-width:none;padding:6px var(--pad) 0;text-align:center}.hi h1{font-size:clamp(52px,6vw,88px)}.go{justify-content:center}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <canvas id="sky" width="1920" height="1200" role="img" aria-label="Night forest. A long-haired swordsman stands in silhouette against a blood moon while four pairs of demon eyes glow in the dark. The slash of a red blade opens into a red aurora scattering ones and zeros."></canvas>
-<nav aria-label="Main"><a href="#cves">CVEs</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav>
 <ul class="cuts" hidden><li><button type="button" aria-expanded="false" aria-controls="card" aria-label="Demon 1: CVE-2026-136954, Remote code execution through license upload"></button></li><li><button type="button" aria-expanded="false" aria-controls="card" aria-label="Demon 2: CVE-2026-113370, SQL injection in a reindex task"></button></li><li><button type="button" aria-expanded="false" aria-controls="card" aria-label="Demon 3: CVE-2026-17603, Remote code execution through the DataStore API"></button></li><li><button type="button" aria-expanded="false" aria-controls="card" aria-label="Demon 4: CVE-2026-5189, Unauthenticated access through a hardcoded credential"></button></li></ul>
 <div id="card" hidden></div>
-<div class="hi"><h1>Shreyas Chavhan</h1><p>Full-time bug bounty hunter.</p><p class="hint" hidden>Four demons are watching. Pick a pair of eyes.</p><div class="go"><a class="mail" href="#contact">Email me</a><span>Open to global roles</span></div></div>
+<div class="hi"><h1>Shreyas Chavhan</h1><p>Full-time bug bounty hunter. Open to global roles.</p><p class="hint" hidden>Four demons are watching. Pick a pair of eyes.</p><nav class="go" aria-label="Main"><a href="#cves">CVEs</a><a href="#writing">Writing</a><a href="#contact">Contact</a><a class="mail" href="#contact">Email me</a></nav></div>
 </header>
 <main id="main" tabindex="-1">
 <section id="cves"><h2>Four CVEs in Sonatype Nexus</h2><ul class="rows">
