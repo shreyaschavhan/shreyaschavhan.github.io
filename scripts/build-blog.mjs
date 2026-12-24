@@ -292,7 +292,8 @@ async function renderPost(page, post, tweets) {
 
 /* ---------- templates ---------- */
 const FAV = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23191614'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%23f5f1ec'%3ESC%3C/text%3E%3C/svg%3E";
-const CSP = "default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'";
+const REACTIONS = 'https://blog-reactions.h1-3989880-research.workers.dev'; // same URL as blog/reactions.js
+const CSP = `default-src 'none'; connect-src ${REACTIONS}; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'`;
 const SOCIAL = [['X', 'https://twitter.com/shreyas_chavhan'], ['Instagram', 'https://www.instagram.com/its.me.shreyas'], ['LinkedIn', 'https://www.linkedin.com/in/shreyaschavhan/'], ['HackerOne', 'https://hackerone.com/shreyaschavhan'], ['PayPal', 'https://paypal.me/shreyaschavhan']];
 const day = (d, o = { day: '2-digit', month: 'short', year: 'numeric' }) => new Intl.DateTimeFormat('en-GB', { ...o, timeZone: 'Asia/Kolkata' }).format(d);
 
@@ -318,7 +319,7 @@ ${image ? `<meta property="og:image" content="${SITE}${image}">\n<meta name="twi
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="/blog/blog.css">
-<script src="/blog/blog.js" defer></script>
+<script src="/blog/blog.js" defer></script>${cls === 'post' ? '\n<link rel="stylesheet" href="/blog/reactions.css">\n<script src="/blog/reactions.js" defer></script>' : ''}
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>
@@ -351,18 +352,21 @@ ${years.map((y) => `<section class="year"><h2>${y}</h2><ol>${posts.filter((p) =>
   });
 }
 
+// Shown by blog/reactions.js once the counts load. The hand-built article has its own copy.
+const likeButton = (slug) => `<div class="like" data-post="${slug}" hidden><button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg><span>Like this post</span><span></span></button><small role="status"></small></div>`;
+
 function postPage(p, newer, older) {
   const near = (q, label) => (q ? `<a href="/blog/${q.slug}/"><small>${label}</small><span>${esc(q.title)}</span></a>` : '<span></span>');
   return shell({
     title: `${p.title} — Shreyas Chavhan`, type: 'article', url: `/blog/${p.slug}/`, cls: 'post', image: p.cover, desc: p.desc,
     main: `<header class="head wrap">
-<p class="meta"><time datetime="${p.date.toISOString().slice(0, 10)}">${day(p.date)}</time>${p.tags.map((t) => `<span>${esc(t)}</span>`).join('')}<span>${p.minutes} min read</span></p>
+<p class="meta"><time datetime="${p.date.toISOString().slice(0, 10)}">${day(p.date)}</time>${p.tags.map((t) => `<span>${esc(t)}</span>`).join('')}<span>${p.minutes} min read</span><span class="views" hidden></span></p>
 <h1${p.title.length > 75 ? ' class="long"' : ''}>${esc(p.title)}</h1>
 </header>
 ${p.cover ? `<div class="cover"><img src="${p.cover}" alt="" decoding="async"></div>` : ''}
 <div class="wrap body${p.toc.length > 1 ? '' : ' no-toc'}">
 ${p.toc.length > 1 ? `<nav class="toc" aria-label="On this page"><ol>${p.toc.map((h) => `<li class="l${h.n}"><a href="#${h.a}">${esc(h.text)}</a></li>`).join('')}</ol></nav>` : ''}
-<main id="main"><article>${p.body}</article></main>
+<main id="main"><article>${p.body}</article>${likeButton(p.slug)}</main>
 </div>
 <nav class="near wrap" aria-label="More posts">${near(newer, 'Newer')}${near(older, 'Older')}</nav>
 <dialog id="zoom" aria-label="Expanded image"><button type="button">close</button><img alt=""></dialog>`,
